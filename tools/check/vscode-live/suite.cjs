@@ -21,18 +21,22 @@ async function hoverText(uri, pos) {
 }
 
 // Switch a data-level setting, then read the data file the extension rewrote: every item in it must be at one of
-// c.levels, and there must be some unless c.levels is empty. Restores the setting, and with it the file.
+// c.levels, and there must be some if the extension's full data (*.all.json) has any at those levels (it has none
+// once VS Code ships them all). Restores the setting, and with it the file.
 async function levelCheck(c) {
   const config = vscode.workspace.getConfiguration();
   const ext = vscode.extensions.all.find((e) => e.packageJSON.name === 'web-spec-additions');
+  const levelled = (file) => {
+    const d = JSON.parse(fs.readFileSync(path.join(ext.extensionPath, 'data', file), 'utf8'));
+    const tags = d.tags || [];
+    return [d.properties, d.atDirectives, d.pseudoClasses, d.pseudoElements, tags, tags.flatMap((t) => t.attributes), d.globalAttributes].flat().filter((e) => e?.level);
+  };
   try {
     await config.update(c.setting, c.value, vscode.ConfigurationTarget.Global);
     await sleep(1000);
-    const d = JSON.parse(fs.readFileSync(path.join(ext.extensionPath, 'data', c.data), 'utf8'));
-    const tags = d.tags || [];
-    const items = [d.properties, d.atDirectives, d.pseudoClasses, d.pseudoElements, tags, tags.flatMap((t) => t.attributes), d.globalAttributes].flat().filter((e) => e?.level);
+    const items = levelled(c.data);
     const wrong = items.filter((e) => !c.levels.includes(e.level));
-    const ok = !wrong.length && (items.length > 0) === (c.levels.length > 0);
+    const ok = !wrong.length && (items.length > 0) === levelled(c.data.replace(/\..*/, '.all.json')).some((e) => c.levels.includes(e.level));
     return { label: c.label, ok, detail: wrong.length ? `also ${wrong[0].level}: ${wrong[0].name}` : `${items.length} items` };
   } catch {
     return { label: c.label, ok: false, detail: '(no setting)' };
@@ -50,7 +54,8 @@ exports.run = async function () {
     if (c.op === 'level') { out.results.push(await levelCheck(c)); continue; }
     const uri = vscode.Uri.file(path.join(ws, c.file));
     const doc = await vscode.workspace.openTextDocument(uri);
-    if (!opened.has(c.file)) { await vscode.window.showTextDocument(doc); opened.add(c.file); await sleep(1500); }
+    // a tab of its own: opening the next file in the preview tab would close this one and clear its diagnostics
+    if (!opened.has(c.file)) { await vscode.window.showTextDocument(doc, { preview: false }); opened.add(c.file); await sleep(1500); }
     const pos = c.line !== undefined ? new vscode.Position(c.line, doc.lineAt(c.line).text.indexOf(c.find) + (c.offset || 0)) : undefined;
     const r = { label: c.label };
     if (c.op === 'complete') {
