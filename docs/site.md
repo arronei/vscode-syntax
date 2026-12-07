@@ -28,7 +28,7 @@ One-time setup: **Settings → Pages → Source: GitHub Actions**. Pages on a pr
 
 ## Status badges
 
-The README's Status table. `build-site` writes one [shields.io endpoint](https://shields.io/badges/endpoint-badge) file per badge to `_site/badges/`, and the README points shields.io at the published copies. They are on Pages because the repo is private and shields.io can't read it.
+The README's Status table. `build-site` draws one SVG per badge to `_site/badges/`, in shields.io's flat style, and the README shows the published copies. They don't come from shields.io: GitHub shows README images through its image proxy, which on 2026-12-07 timed out on every shields.io badge on GitHub, but reaches Pages.
 
 | Badge | Green | Yellow / red |
 |---|---|---|
@@ -38,7 +38,7 @@ The README's Status table. `build-site` writes one [shields.io endpoint](https:/
 | VS Code data | The report used the language-service releases VS Code stable installs now | `used → current` VS Code version: a rerun would compare against newer data |
 | Upstream repos, vscode-custom-data and mdn/data | No commits on upstream's default branch since the report | Number of new commits |
 
-The daily run is what moves them: it reruns the gap report on the latest data and commits it, then the comparisons are made at build time. So between daily runs a badge only goes yellow when something new comes out. A lookup that fails gives a grey "unknown" badge and doesn't stop the deploy. shields.io caches each badge for about 5 minutes.
+The daily run is what moves them: it reruns the gap report on the latest data and commits it, then the comparisons are made at build time. So between daily runs a badge only goes yellow when something new comes out. A lookup that fails gives a grey "unknown" badge and doesn't stop the deploy. Pages serves each badge with a 10-minute cache.
 
 ## Changes
 

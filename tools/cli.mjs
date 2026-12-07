@@ -176,9 +176,24 @@ function changes() {
   }).reverse();
 }
 
-// shields.io endpoint badges (https://shields.io/badges/endpoint-badge) for the README: how the published gap report
-// compares with the latest data releases and upstream commits. Yellow means a rerun would pick up something new.
-// A failed lookup gives a grey "unknown" badge instead of failing the deploy.
+// A badge in shields.io's flat style, drawn here rather than by shields.io: the README's images go through GitHub's
+// image proxy, which on 2026-12-07 timed out on every shields.io badge on GitHub but reaches Pages.
+const BADGE_COLORS = { brightgreen: '#4c1', yellow: '#dfb317', red: '#e05d44', lightgrey: '#9f9f9f' };
+function badgeSvg(label, message, color) {
+  const xml = (s) => s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/"/g, '&quot;');
+  // TODO: arronei: about 6.5px a character at Verdana 11px; textLength fits the text to the box, so it never overflows
+  const lw = Math.round(label.length * 6.5) + 10, mw = Math.round(message.length * 6.5) + 10, w = lw + mw;
+  const text = (t, x, len) => `<text x="${x}" y="15" fill="#010101" fill-opacity=".3" textLength="${len}">${xml(t)}</text><text x="${x}" y="14" textLength="${len}">${xml(t)}</text>`;
+  return `<svg xmlns="http://www.w3.org/2000/svg" width="${w}" height="20" role="img" aria-label="${xml(label)}: ${xml(message)}"><title>${xml(label)}: ${xml(message)}</title>`
+    + '<linearGradient id="s" x2="0" y2="100%"><stop offset="0" stop-color="#bbb" stop-opacity=".1"/><stop offset="1" stop-opacity=".1"/></linearGradient>'
+    + `<clipPath id="r"><rect width="${w}" height="20" rx="3" fill="#fff"/></clipPath>`
+    + `<g clip-path="url(#r)"><rect width="${lw}" height="20" fill="#555"/><rect x="${lw}" width="${mw}" height="20" fill="${BADGE_COLORS[color]}"/><rect width="${w}" height="20" fill="url(#s)"/></g>`
+    + `<g fill="#fff" text-anchor="middle" font-family="Verdana,Geneva,DejaVu Sans,sans-serif" font-size="11">${text(label, lw / 2, lw - 10)}${text(message, lw + mw / 2, mw - 10)}</g></svg>\n`;
+}
+
+// The README's status badges: how the published gap report compares with the latest data releases and upstream
+// commits. Yellow means a rerun would pick up something new. A failed lookup gives a grey "unknown" badge instead
+// of failing the deploy.
 async function badges(dir) {
   fs.mkdirSync(dir);
   const report = readJSON(path.join(root, 'reports', 'latest.json'));
@@ -186,7 +201,7 @@ async function badges(dir) {
   const badge = async (name, label, status) => {
     let message = 'unknown', color = 'lightgrey';
     try { [message, color] = await status(); } catch (e) { console.warn(yellow(`badge ${name}: ${e.message}`)); }
-    fs.writeFileSync(path.join(dir, `${name}.json`), JSON.stringify({ schemaVersion: 1, label, message, color }) + '\n');
+    fs.writeFileSync(path.join(dir, `${name}.svg`), badgeSvg(label, message, color));
   };
   const days = (Date.now() - new Date(report.generatedAt)) / 864e5;
   await badge('report', 'gap report', () => [report.generatedAt.slice(0, 10), days < 7 ? 'brightgreen' : days < 30 ? 'yellow' : 'red']);
