@@ -222,6 +222,12 @@
       "name": "text-autospace-size"
     },
     {
+      "name": "text-decoration-skip-spaces"
+    },
+    {
+      "name": "timeline-trigger-range"
+    },
+    {
       "name": "view-transition-group"
     },
     {

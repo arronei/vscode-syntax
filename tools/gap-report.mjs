@@ -42,9 +42,13 @@ for (const f of Object.values(wf.features)) {
 }
 const baselineLabel = (b) => (b === 'high' ? 'Widely available' : b === 'low' ? 'Newly available' : 'Limited');
 
+// Which browsers have it in any form, behind a flag, prefixed or partial too, and haven't removed it
+const implementedIn = (compat) => BROWSERS.filter((b) => [].concat(compat?.support?.[b] ?? []).some((x) => x.version_added && !x.version_removed));
+
 function entry(name, bcdKey, compat, specHref) {
   const ships = shippingIn(compat);
   const preview = shippingIn(compat, true);
+  const implemented = implementedIn(compat);
   const bl = baselineByKey[bcdKey];
   return {
     name,
@@ -54,6 +58,7 @@ function entry(name, bcdKey, compat, specHref) {
     bcdKey: compat ? bcdKey : undefined,
     shipsIn: ships,
     previewIn: preview.length ? preview : undefined,
+    implementedIn: implemented.length ? implemented : undefined,
     baseline: bl ? baselineLabel(bl.baseline) : (ships.length === 4 ? 'All 4 browsers' : undefined),
     spec: specHref || compat?.__compat?.spec_url || compat?.spec_url,
     mdn: compat?.mdn_url,

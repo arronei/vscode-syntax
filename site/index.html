@@ -258,20 +258,20 @@ getJSON('latest.json')
   .catch((e) => { for (const id of Object.keys(REPORTS)) document.getElementById(id).innerHTML = `<p class="muted">Couldn't load the gap report (${esc(e.message)}).</p>`; });
 
 // ---------- what's changed tab ----------
-// changes.json (changes() in tools/cli.mjs): newest version first, each change { name, from, to }
+// changes.json (changes() in tools/cli.mjs): newest version first, each change { name, from, to, reason }
 const CHANGES = ['Added', 'Updated', 'Removed'];
 const kind = (e) => (!e.from ? 'Added' : !e.to ? 'Removed' : 'Updated');
 const changeCell = (e, c) => esc(kind(e) !== 'Updated' || e.from[c] === e.to[c] ? (e.to || e.from)[c] : `${e.from[c]} → ${e.to[c]}`);
 const changeTable = (changes) => {
   const cols = Object.keys(changes[0].to || changes[0].from);
   const rows = [...changes].sort((a, b) => CHANGES.indexOf(kind(a)) - CHANGES.indexOf(kind(b)))
-    .map((e) => `<tr><td>${kind(e)}</td><td><code>${esc(e.name)}</code></td>${cols.map((c) => `<td>${changeCell(e, c)}</td>`).join('')}</tr>`);
-  return `<div class="scroll"><table><thead><tr><th>Change</th><th>Name</th>${cols.map((c) => `<th>${esc(c)}</th>`).join('')}</tr></thead><tbody>${rows.join('')}</tbody></table></div>`;
+    .map((e) => `<tr><td>${kind(e)}</td><td><code>${esc(e.name)}</code></td><td>${esc(e.reason ?? '')}</td>${cols.map((c) => `<td>${changeCell(e, c)}</td>`).join('')}</tr>`);
+  return `<div class="scroll"><table><thead><tr><th>Change</th><th>Name</th><th>Reason</th>${cols.map((c) => `<th>${esc(c)}</th>`).join('')}</tr></thead><tbody>${rows.join('')}</tbody></table></div>`;
 };
 getJSON('changes.json').then((versions) => {
   document.getElementById('changes').innerHTML = `
     <h2>What's changed</h2>
-    <p>What each version of the extension added, updated and removed compared with the version before. Updated is a new level or browser support. An item is removed once VS Code's built-in data has it.</p>
+    <p>What each version of the extension added, updated and removed compared with the version before, and why. Updated is a new level or browser support. An item is removed once VS Code's built-in data has it, or once it's in no spec and no browser, not even behind a flag.</p>
     ${versions.map((v, i) => {
       const first = i === versions.length - 1, all = v.sections.flatMap((s) => s.changes);
       const counts = CHANGES.map((k) => [k, all.filter((e) => kind(e) === k).length]).filter(([, n]) => n).map(([k, n]) => `${n} ${k.toLowerCase()}`).join(' · ');

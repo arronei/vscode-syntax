@@ -138,21 +138,40 @@ function changes() {
     return out;
   };
   const versions = git('tag', '-l', 'v*', '--sort=v:refname').split('\n').filter(Boolean)
-    .map((tag) => ({ version: tag.slice(1), date: git('log', '-1', '--format=%cs', tag), notes: git('log', '-1', '--format=%s', tag), md: git('show', `${tag}:extension/CONTENTS.md`) }));
+    .map((tag) => ({ version: tag.slice(1), date: git('log', '-1', '--format=%cs', tag), notes: git('log', '-1', '--format=%s', tag), md: git('show', `${tag}:extension/CONTENTS.md`), report: git('show', `${tag}:reports/latest.json`) }));
   const { version } = readJSON(path.join(root, 'extension', 'package.json'));
   if (!versions.some((v) => v.version === version)) {
-    versions.push({ version, date: new Date().toISOString().slice(0, 10), notes: git('log', '-1', '--format=%s'), md: fs.readFileSync(path.join(root, 'extension', 'CONTENTS.md'), 'utf8') });
+    const read = (file) => fs.readFileSync(path.join(root, file), 'utf8');
+    versions.push({ version, date: new Date().toISOString().slice(0, 10), notes: git('log', '-1', '--format=%s'), md: read('extension/CONTENTS.md'), report: read('reports/latest.json') });
   }
-  // Each change is { name, from, to }: no from is added, no to is removed
-  let was = {};
-  return versions.map(({ md, notes, ...v }) => {
-    const now = items(md);
+  // The gap report at each version says why an item changed: VS Code's data had it or not, and which browsers shipped it
+  const gaps = (report) => new Map(Object.values(JSON.parse(report).gaps ?? {}).flat().map((g) => [g.name, g]));
+  const BROWSER = { chrome: 'Chrome', edge: 'Edge', firefox: 'Firefox', safari: 'Safari' };
+  const browsers = (list) => [].concat(list ?? []).map((b) => BROWSER[b] ?? b).join(', ');
+  // Each change is { name, from, to, reason }: no from is added, no to is removed
+  let was = {}, wasGaps = new Map();
+  return versions.map(({ md, report, notes, ...v }) => {
+    const now = items(md), nowGaps = gaps(report);
+    const vscode = `VS Code ${JSON.parse(report).vscode?.version ?? ''}`.trim();
+    const hover = Object.keys(now).find((s) => s.startsWith('Hover'));
+    const reason = (section, name, from, to) => {
+      const g = nowGaps.get(name), ships = browsers(g?.shipsIn), preview = browsers(g?.previewIn);
+      if (from && to) return [...new Set(Object.keys(to).filter((c) => from[c] !== to[c]).map((c) => (c === 'Level' ? 'Level changed' : 'Browser support changed')))].join(', ');
+      if (section === hover) return to ? `${vscode} has the property, without a description` : g ? `${vscode} dropped the property` : `${vscode} has a description`;
+      if (to) return ships ? `${wasGaps.get(name)?.shipsIn.length === 0 ? 'Now ships' : 'Ships'} in ${ships}` : preview ? `Ships in preview builds of ${preview}` : was[hover]?.[name] ? `${vscode} dropped the property` : (g?.inSpec ?? !!g?.spec) ? 'In a spec' : 'Added by hand';
+      if (now[hover]?.[name]) return `${vscode} has it, without a description`;
+      if (!g) return `${vscode} has it`;
+      // since implementedIn, items stay while in a spec or a browser; before it, they went once no browser shipped them
+      return ships || preview ? 'Taken out by hand' : (g.inSpec ?? !!g.spec) || g.implementedIn ? 'No browser ships it any more' : 'No longer in a spec or any browser';
+    };
     const sections = [...new Set([...Object.keys(now), ...Object.keys(was)])].map((section) => {
       const a = was[section] || {}, b = now[section] || {};
-      const changes = [...new Set([...Object.keys(b), ...Object.keys(a)])].filter((n) => JSON.stringify(a[n]) !== JSON.stringify(b[n])).map((name) => ({ name, from: a[name], to: b[name] }));
+      const changes = [...new Set([...Object.keys(b), ...Object.keys(a)])].filter((n) => JSON.stringify(a[n]) !== JSON.stringify(b[n]))
+        .map((name) => ({ name, from: a[name], to: b[name], reason: reason(section, name, a[name], b[name]) }));
       return { section, changes };
     }).filter((s) => s.changes.length);
     was = now;
+    wasGaps = nowGaps;
     return { ...v, notes: notes.replace(/^Extension v?[\d.]+:\s*/, ''), sections };
   }).reverse();
 }

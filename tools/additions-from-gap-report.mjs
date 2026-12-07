@@ -7,6 +7,9 @@
 // so `proprietary` or `P1,P2,proprietary` work too. `preview` keeps items that ship unflagged only in a browser preview
 // (previewIn in the report), such as block-ellipsis in Safari Technology Preview. Skips names already listed in other additions
 // files. If the output file exists, entries keep any hand-written fields (description, values, syntax).
+// Once listed, an item stays while VS Code lacks it and it's still in a spec or in any browser, behind a flag too: only
+// when it's in neither does it go. The same goes for a built-in property the extension described (css-hover.json) once
+// VS Code drops it.
 // CSS entries need no hand-written text: the build describes them from the specs. HTML items go to
 // additions/html/<same file name>, described from the specs by tools/html-from-specs.mjs.
 import fs from 'fs';
@@ -23,7 +26,9 @@ const picks = new Set(pickArg.split(','));
 const report = JSON.parse(fs.readFileSync(reportFile, 'utf8'));
 // a report made against other VS Code data would add or drop the wrong items
 vscodeData.assertBaseline(report.vscode, reportFile, 'npm run gap-report');
-const keep = (list) => (list || []).filter((e) => picks.has(e.priority) || picks.has(e.level) || (picks.has('preview') && e.previewIn));
+const had = new Set(); // lower-case names listed before, filled below
+const stays = (e) => had.has(e.name.toLowerCase()) && ((e.inSpec ?? !!e.spec) || !!e.implementedIn);
+const keep = (list) => (list || []).filter((e) => picks.has(e.priority) || picks.has(e.level) || (picks.has('preview') && e.previewIn) || stays(e));
 
 const cssDir = path.dirname(path.resolve(outFile));
 const elsewhere = new Set();
@@ -33,6 +38,8 @@ for (const f of fs.existsSync(cssDir) ? fs.readdirSync(cssDir) : []) {
   for (const x of [...(a.properties || []), ...(a.atRules || []), ...(a.selectors || [])]) elsewhere.add(x.name);
 }
 const previous = fs.existsSync(outFile) ? JSON.parse(fs.readFileSync(outFile, 'utf8')) : {};
+const hoverFile = path.join(import.meta.dirname, '..', 'extension', 'data', 'css-hover.json');
+for (const n of [...['properties', 'atRules', 'selectors'].flatMap((k) => (previous[k] || []).map((x) => x.name)), ...Object.keys(fs.existsSync(hoverFile) ? JSON.parse(fs.readFileSync(hoverFile, 'utf8')) : {})]) had.add(n.toLowerCase());
 const merge = (kind, names) => {
   const old = new Map((previous[kind] || []).map((x) => [x.name, x]));
   return names.filter((n) => !elsewhere.has(n)).map((n) => ({ ...(old.get(n) || {}), name: n }));
@@ -69,6 +76,7 @@ for (const f of fs.existsSync(htmlDir) ? fs.readdirSync(htmlDir) : []) {
 }
 const prevHtml = fs.existsSync(htmlOut) ? JSON.parse(fs.readFileSync(htmlOut, 'utf8')) : {};
 const prevEntry = new Map(['elements', 'attributes', 'globalAttributes'].flatMap((k) => (prevHtml[k] || []).map((x) => [keyOf(k, x), x])));
+for (const k of prevEntry.keys()) had.add(k);
 
 // Value sets to reuse when the keywords match: our own, then VS Code's (which come with value descriptions)
 const builtinHtml = vscodeData.builtinHtml();
