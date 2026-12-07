@@ -1,19 +1,19 @@
 {
-  "generatedAt": "2026-12-02T06:47:04.870Z",
+  "generatedAt": "2026-12-07T22:45:00.334Z",
   "sources": {
     "mdn-data": "2.38.1",
-    "@mdn/browser-compat-data": "8.1.11",
-    "@webref/css": "8.8.1",
+    "@mdn/browser-compat-data": "8.1.12",
+    "@webref/css": "8.8.2",
     "@webref/elements": "2.9.2",
-    "web-features": "3.48.0"
+    "web-features": "3.49.0"
   },
   "vscode": {
-    "version": "1.148.0",
-    "vscode-css-languageservice": "7.0.0-next.2",
-    "vscode-html-languageservice": "6.0.0-next.2"
+    "version": "1.149.0",
+    "vscode-css-languageservice": "7.0.0-next.4",
+    "vscode-html-languageservice": "6.0.0-next.3"
   },
   "shipped": {
-    "cssProperties": 888,
+    "cssProperties": 910,
     "atRules": 25,
     "pseudoClasses": 111,
     "pseudoElements": 90,
@@ -22,13 +22,13 @@
   },
   "summary": {
     "cssProperties": {
-      "total": 295,
+      "total": 281,
       "P1": 1,
-      "P2": 57,
-      "P3": 237,
+      "P2": 60,
+      "P3": 220,
       "baseline": 1,
-      "standard": 20,
-      "draft": 219,
+      "standard": 19,
+      "draft": 206,
       "proprietary": 55
     },
     "atRules": {
@@ -44,8 +44,8 @@
     "selectors": {
       "total": 48,
       "P1": 0,
-      "P2": 11,
-      "P3": 37,
+      "P2": 12,
+      "P3": 36,
       "baseline": 0,
       "standard": 0,
       "draft": 45,
@@ -81,7 +81,7 @@
       "draft": 3,
       "proprietary": 4
     },
-    "emptyCssDescriptions": 61
+    "emptyCssDescriptions": 16
   },
   "gaps": {
     "cssProperties": [
@@ -426,20 +426,6 @@
         "priority": "P3"
       },
       {
-        "name": "border-shape",
-        "level": "draft",
-        "bcdKey": "css.properties.border-shape",
-        "shipsIn": [
-          "chrome",
-          "edge"
-        ],
-        "baseline": "Limited",
-        "spec": "https://drafts.csswg.org/css-borders-4/#propdef-border-shape",
-        "mdn": "https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/border-shape",
-        "inSpec": true,
-        "priority": "P2"
-      },
-      {
         "name": "border-top-clip",
         "level": "draft",
         "shipsIn": [],
@@ -739,205 +725,222 @@
         "name": "corner",
         "level": "draft",
         "bcdKey": "css.properties.corner",
-        "shipsIn": [],
-        "previewIn": [
-          "chrome"
+        "shipsIn": [
+          "chrome",
+          "edge"
         ],
+        "baseline": "Limited",
         "spec": "https://drafts.csswg.org/css-borders-4/#propdef-corner",
         "inSpec": true,
-        "priority": "P3"
+        "priority": "P2"
       },
       {
         "name": "corner-block-end",
         "level": "draft",
         "bcdKey": "css.properties.corner-block-end",
-        "shipsIn": [],
-        "previewIn": [
-          "chrome"
+        "shipsIn": [
+          "chrome",
+          "edge"
         ],
+        "baseline": "Limited",
         "spec": "https://drafts.csswg.org/css-borders-4/#propdef-corner-block-end",
         "inSpec": true,
-        "priority": "P3"
+        "priority": "P2"
       },
       {
         "name": "corner-block-start",
         "level": "draft",
         "bcdKey": "css.properties.corner-block-start",
-        "shipsIn": [],
-        "previewIn": [
-          "chrome"
+        "shipsIn": [
+          "chrome",
+          "edge"
         ],
+        "baseline": "Limited",
         "spec": "https://drafts.csswg.org/css-borders-4/#propdef-corner-block-start",
         "inSpec": true,
-        "priority": "P3"
+        "priority": "P2"
       },
       {
         "name": "corner-bottom",
         "level": "draft",
         "bcdKey": "css.properties.corner-bottom",
-        "shipsIn": [],
-        "previewIn": [
-          "chrome"
+        "shipsIn": [
+          "chrome",
+          "edge"
         ],
+        "baseline": "Limited",
         "spec": "https://drafts.csswg.org/css-borders-4/#propdef-corner-bottom",
         "inSpec": true,
-        "priority": "P3"
+        "priority": "P2"
       },
       {
         "name": "corner-bottom-left",
         "level": "draft",
         "bcdKey": "css.properties.corner-bottom-left",
-        "shipsIn": [],
-        "previewIn": [
-          "chrome"
+        "shipsIn": [
+          "chrome",
+          "edge"
         ],
+        "baseline": "Limited",
         "spec": "https://drafts.csswg.org/css-borders-4/#propdef-corner-bottom-left",
         "inSpec": true,
-        "priority": "P3"
+        "priority": "P2"
       },
       {
         "name": "corner-bottom-right",
         "level": "draft",
         "bcdKey": "css.properties.corner-bottom-right",
-        "shipsIn": [],
-        "previewIn": [
-          "chrome"
+        "shipsIn": [
+          "chrome",
+          "edge"
         ],
+        "baseline": "Limited",
         "spec": "https://drafts.csswg.org/css-borders-4/#propdef-corner-bottom-right",
         "inSpec": true,
-        "priority": "P3"
+        "priority": "P2"
       },
       {
         "name": "corner-end-end",
         "level": "draft",
         "bcdKey": "css.properties.corner-end-end",
-        "shipsIn": [],
-        "previewIn": [
-          "chrome"
+        "shipsIn": [
+          "chrome",
+          "edge"
         ],
+        "baseline": "Limited",
         "spec": "https://drafts.csswg.org/css-borders-4/#propdef-corner-end-end",
         "inSpec": true,
-        "priority": "P3"
+        "priority": "P2"
       },
       {
         "name": "corner-end-start",
         "level": "draft",
         "bcdKey": "css.properties.corner-end-start",
-        "shipsIn": [],
-        "previewIn": [
-          "chrome"
+        "shipsIn": [
+          "chrome",
+          "edge"
         ],
+        "baseline": "Limited",
         "spec": "https://drafts.csswg.org/css-borders-4/#propdef-corner-end-start",
         "inSpec": true,
-        "priority": "P3"
+        "priority": "P2"
       },
       {
         "name": "corner-inline-end",
         "level": "draft",
         "bcdKey": "css.properties.corner-inline-end",
-        "shipsIn": [],
-        "previewIn": [
-          "chrome"
+        "shipsIn": [
+          "chrome",
+          "edge"
         ],
+        "baseline": "Limited",
         "spec": "https://drafts.csswg.org/css-borders-4/#propdef-corner-inline-end",
         "inSpec": true,
-        "priority": "P3"
+        "priority": "P2"
       },
       {
         "name": "corner-inline-start",
         "level": "draft",
         "bcdKey": "css.properties.corner-inline-start",
-        "shipsIn": [],
-        "previewIn": [
-          "chrome"
+        "shipsIn": [
+          "chrome",
+          "edge"
         ],
+        "baseline": "Limited",
         "spec": "https://drafts.csswg.org/css-borders-4/#propdef-corner-inline-start",
         "inSpec": true,
-        "priority": "P3"
+        "priority": "P2"
       },
       {
         "name": "corner-left",
         "level": "draft",
         "bcdKey": "css.properties.corner-left",
-        "shipsIn": [],
-        "previewIn": [
-          "chrome"
+        "shipsIn": [
+          "chrome",
+          "edge"
         ],
+        "baseline": "Limited",
         "spec": "https://drafts.csswg.org/css-borders-4/#propdef-corner-left",
         "inSpec": true,
-        "priority": "P3"
+        "priority": "P2"
       },
       {
         "name": "corner-right",
         "level": "draft",
         "bcdKey": "css.properties.corner-right",
-        "shipsIn": [],
-        "previewIn": [
-          "chrome"
+        "shipsIn": [
+          "chrome",
+          "edge"
         ],
+        "baseline": "Limited",
         "spec": "https://drafts.csswg.org/css-borders-4/#propdef-corner-right",
         "inSpec": true,
-        "priority": "P3"
+        "priority": "P2"
       },
       {
         "name": "corner-start-end",
         "level": "draft",
         "bcdKey": "css.properties.corner-start-end",
-        "shipsIn": [],
-        "previewIn": [
-          "chrome"
+        "shipsIn": [
+          "chrome",
+          "edge"
         ],
+        "baseline": "Limited",
         "spec": "https://drafts.csswg.org/css-borders-4/#propdef-corner-start-end",
         "inSpec": true,
-        "priority": "P3"
+        "priority": "P2"
       },
       {
         "name": "corner-start-start",
         "level": "draft",
         "bcdKey": "css.properties.corner-start-start",
-        "shipsIn": [],
-        "previewIn": [
-          "chrome"
+        "shipsIn": [
+          "chrome",
+          "edge"
         ],
+        "baseline": "Limited",
         "spec": "https://drafts.csswg.org/css-borders-4/#propdef-corner-start-start",
         "inSpec": true,
-        "priority": "P3"
+        "priority": "P2"
       },
       {
         "name": "corner-top",
         "level": "draft",
         "bcdKey": "css.properties.corner-top",
-        "shipsIn": [],
-        "previewIn": [
-          "chrome"
+        "shipsIn": [
+          "chrome",
+          "edge"
         ],
+        "baseline": "Limited",
         "spec": "https://drafts.csswg.org/css-borders-4/#propdef-corner-top",
         "inSpec": true,
-        "priority": "P3"
+        "priority": "P2"
       },
       {
         "name": "corner-top-left",
         "level": "draft",
         "bcdKey": "css.properties.corner-top-left",
-        "shipsIn": [],
-        "previewIn": [
-          "chrome"
+        "shipsIn": [
+          "chrome",
+          "edge"
         ],
+        "baseline": "Limited",
         "spec": "https://drafts.csswg.org/css-borders-4/#propdef-corner-top-left",
         "inSpec": true,
-        "priority": "P3"
+        "priority": "P2"
       },
       {
         "name": "corner-top-right",
         "level": "draft",
         "bcdKey": "css.properties.corner-top-right",
-        "shipsIn": [],
-        "previewIn": [
-          "chrome"
+        "shipsIn": [
+          "chrome",
+          "edge"
         ],
+        "baseline": "Limited",
         "spec": "https://drafts.csswg.org/css-borders-4/#propdef-corner-top-right",
         "inSpec": true,
-        "priority": "P3"
+        "priority": "P2"
       },
       {
         "name": "cue",
@@ -1091,19 +1094,6 @@
         "priority": "P2"
       },
       {
-        "name": "flex-line-count",
-        "level": "draft",
-        "bcdKey": "css.properties.flex-line-count",
-        "shipsIn": [
-          "chrome",
-          "edge"
-        ],
-        "spec": "https://drafts.csswg.org/css-flexbox-2/#propdef-flex-line-count",
-        "mdn": "https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/flex-line-count",
-        "inSpec": true,
-        "priority": "P2"
-      },
-      {
         "name": "float-defer",
         "level": "draft",
         "shipsIn": [],
@@ -1158,20 +1148,6 @@
         "spec": "https://drafts.csswg.org/css-gcpm-3/#propdef-footnote-policy",
         "inSpec": true,
         "priority": "P3"
-      },
-      {
-        "name": "frame-sizing",
-        "level": "draft",
-        "bcdKey": "css.properties.frame-sizing",
-        "shipsIn": [
-          "chrome",
-          "edge"
-        ],
-        "baseline": "Limited",
-        "spec": "https://drafts.csswg.org/css-sizing-4/#propdef-frame-sizing",
-        "mdn": "https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/frame-sizing",
-        "inSpec": true,
-        "priority": "P2"
       },
       {
         "name": "front-limit",
@@ -1323,21 +1299,6 @@
         "priority": "P3"
       },
       {
-        "name": "link-parameters",
-        "level": "draft",
-        "bcdKey": "css.properties.link-parameters",
-        "shipsIn": [],
-        "previewIn": [
-          "firefox",
-          "safari"
-        ],
-        "baseline": "Limited",
-        "spec": "https://drafts.csswg.org/css-link-params-1/#propdef-link-parameters",
-        "mdn": "https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/link-parameters",
-        "inSpec": true,
-        "priority": "P3"
-      },
-      {
         "name": "margin-break",
         "level": "draft",
         "shipsIn": [],
@@ -1468,18 +1429,9 @@
       {
         "name": "overscroll-container-type",
         "level": "draft",
+        "bcdKey": "css.properties.overscroll-container-type",
         "shipsIn": [],
         "spec": "https://drafts.csswg.org/css-overscroll-2/#propdef-overscroll-container-type",
-        "inSpec": true,
-        "priority": "P3"
-      },
-      {
-        "name": "path-length",
-        "level": "standard",
-        "bcdKey": "css.properties.path-length",
-        "shipsIn": [],
-        "spec": "https://w3c.github.io/svgwg/svg2-draft/paths.html#PathLengthCSSProperty",
-        "mdn": "https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/path-length",
         "inSpec": true,
         "priority": "P3"
       },
@@ -1968,19 +1920,6 @@
         "priority": "P2"
       },
       {
-        "name": "scroll-axis-lock",
-        "level": "draft",
-        "bcdKey": "css.properties.scroll-axis-lock",
-        "shipsIn": [
-          "chrome",
-          "edge"
-        ],
-        "baseline": "Limited",
-        "spec": "https://drafts.csswg.org/css-overflow-5/#propdef-scroll-axis-lock",
-        "inSpec": true,
-        "priority": "P2"
-      },
-      {
         "name": "shape-inside",
         "level": "draft",
         "shipsIn": [],
@@ -2167,6 +2106,7 @@
           "firefox"
         ],
         "spec": "https://drafts.csswg.org/css-text-4/#propdef-text-autospace-size",
+        "mdn": "https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/text-autospace-size",
         "inSpec": true,
         "priority": "P3"
       },
@@ -2190,13 +2130,11 @@
         "name": "text-decoration-skip-spaces",
         "level": "draft",
         "bcdKey": "css.properties.text-decoration-skip-spaces",
-        "shipsIn": [
-          "chrome"
-        ],
+        "shipsIn": [],
         "baseline": "Limited",
         "spec": "https://drafts.csswg.org/css-text-decor-4/#propdef-text-decoration-skip-spaces",
         "inSpec": true,
-        "priority": "P2"
+        "priority": "P3"
       },
       {
         "name": "text-emphasis-skip",
@@ -2205,20 +2143,6 @@
         "spec": "https://drafts.csswg.org/css-text-decor-4/#propdef-text-emphasis-skip",
         "inSpec": true,
         "priority": "P3"
-      },
-      {
-        "name": "text-fit",
-        "level": "draft",
-        "bcdKey": "css.properties.text-fit",
-        "shipsIn": [
-          "chrome",
-          "edge"
-        ],
-        "baseline": "Limited",
-        "spec": "https://drafts.csswg.org/css-text-5/#propdef-text-fit",
-        "mdn": "https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/text-fit",
-        "inSpec": true,
-        "priority": "P2"
       },
       {
         "name": "text-group-align",
@@ -2237,88 +2161,12 @@
         "priority": "P3"
       },
       {
-        "name": "timeline-trigger-activation-range",
+        "name": "timeline-trigger-range",
         "level": "draft",
-        "bcdKey": "css.properties.timeline-trigger-activation-range",
-        "shipsIn": [
-          "chrome",
-          "edge"
-        ],
-        "baseline": "Limited",
-        "spec": "https://drafts.csswg.org/animation-triggers-1/#propdef-timeline-trigger-activation-range",
-        "mdn": "https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/timeline-trigger-activation-range",
+        "shipsIn": [],
+        "spec": "https://drafts.csswg.org/animation-triggers-1/#propdef-timeline-trigger-range",
         "inSpec": true,
-        "priority": "P2"
-      },
-      {
-        "name": "timeline-trigger-activation-range-end",
-        "level": "draft",
-        "bcdKey": "css.properties.timeline-trigger-activation-range-end",
-        "shipsIn": [
-          "chrome",
-          "edge"
-        ],
-        "baseline": "Limited",
-        "spec": "https://drafts.csswg.org/animation-triggers-1/#propdef-timeline-trigger-activation-range-end",
-        "mdn": "https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/timeline-trigger-activation-range-end",
-        "inSpec": true,
-        "priority": "P2"
-      },
-      {
-        "name": "timeline-trigger-activation-range-start",
-        "level": "draft",
-        "bcdKey": "css.properties.timeline-trigger-activation-range-start",
-        "shipsIn": [
-          "chrome",
-          "edge"
-        ],
-        "baseline": "Limited",
-        "spec": "https://drafts.csswg.org/animation-triggers-1/#propdef-timeline-trigger-activation-range-start",
-        "mdn": "https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/timeline-trigger-activation-range-start",
-        "inSpec": true,
-        "priority": "P2"
-      },
-      {
-        "name": "timeline-trigger-active-range",
-        "level": "draft",
-        "bcdKey": "css.properties.timeline-trigger-active-range",
-        "shipsIn": [
-          "chrome",
-          "edge"
-        ],
-        "baseline": "Limited",
-        "spec": "https://drafts.csswg.org/animation-triggers-1/#propdef-timeline-trigger-active-range",
-        "mdn": "https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/timeline-trigger-active-range",
-        "inSpec": true,
-        "priority": "P2"
-      },
-      {
-        "name": "timeline-trigger-active-range-end",
-        "level": "draft",
-        "bcdKey": "css.properties.timeline-trigger-active-range-end",
-        "shipsIn": [
-          "chrome",
-          "edge"
-        ],
-        "baseline": "Limited",
-        "spec": "https://drafts.csswg.org/animation-triggers-1/#propdef-timeline-trigger-active-range-end",
-        "mdn": "https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/timeline-trigger-active-range-end",
-        "inSpec": true,
-        "priority": "P2"
-      },
-      {
-        "name": "timeline-trigger-active-range-start",
-        "level": "draft",
-        "bcdKey": "css.properties.timeline-trigger-active-range-start",
-        "shipsIn": [
-          "chrome",
-          "edge"
-        ],
-        "baseline": "Limited",
-        "spec": "https://drafts.csswg.org/animation-triggers-1/#propdef-timeline-trigger-active-range-start",
-        "mdn": "https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/timeline-trigger-active-range-start",
-        "inSpec": true,
-        "priority": "P2"
+        "priority": "P3"
       },
       {
         "name": "user-modify",
@@ -2340,20 +2188,6 @@
           "edge"
         ],
         "spec": "https://drafts.csswg.org/css-view-transitions-2/#propdef-view-transition-group",
-        "inSpec": true,
-        "priority": "P2"
-      },
-      {
-        "name": "view-transition-scope",
-        "level": "draft",
-        "bcdKey": "css.properties.view-transition-scope",
-        "shipsIn": [
-          "chrome",
-          "edge"
-        ],
-        "baseline": "Limited",
-        "spec": "https://drafts.csswg.org/css-view-transitions-2/#propdef-view-transition-scope",
-        "mdn": "https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/view-transition-scope",
         "inSpec": true,
         "priority": "P2"
       },
@@ -2434,19 +2268,6 @@
         "priority": "P2"
       },
       {
-        "name": "window-drag",
-        "level": "draft",
-        "bcdKey": "css.properties.window-drag",
-        "shipsIn": [
-          "chrome",
-          "edge"
-        ],
-        "baseline": "Limited",
-        "spec": "https://drafts.csswg.org/css-ui-4/#propdef-window-drag",
-        "inSpec": true,
-        "priority": "P2"
-      },
-      {
         "name": "word-space-transform",
         "level": "draft",
         "shipsIn": [],
@@ -2487,6 +2308,7 @@
         ],
         "baseline": "Limited",
         "spec": "https://drafts.csswg.org/css-text-4/#propdef-wrap-inside",
+        "mdn": "https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/wrap-inside",
         "inSpec": true,
         "priority": "P2"
       },
@@ -3391,13 +3213,6 @@
         "priority": "P3"
       },
       {
-        "name": "::overscroll-backdrop",
-        "level": "draft",
-        "shipsIn": [],
-        "spec": "https://drafts.csswg.org/css-overscroll-2/#selectordef-overscroll-backdrop",
-        "priority": "P3"
-      },
-      {
         "name": "::reveal-icon",
         "level": "draft",
         "shipsIn": [],
@@ -3501,6 +3316,7 @@
         "level": "draft",
         "bcdKey": "css.selectors.heading",
         "shipsIn": [
+          "firefox",
           "safari"
         ],
         "baseline": "Limited",
@@ -3512,10 +3328,12 @@
         "name": ":heading",
         "level": "draft",
         "bcdKey": "css.selectors.headingfunction",
-        "shipsIn": [],
+        "shipsIn": [
+          "firefox"
+        ],
         "baseline": "Limited",
         "spec": "https://drafts.csswg.org/selectors-5/#heading-functional-pseudo",
-        "priority": "P3"
+        "priority": "P2"
       },
       {
         "name": ":high-value",
@@ -3619,8 +3437,17 @@
         "priority": "P3"
       },
       {
+        "name": ":overscroll-backdrop",
+        "level": "draft",
+        "bcdKey": "css.selectors.overscroll-backdrop",
+        "shipsIn": [],
+        "spec": "https://drafts.csswg.org/css-overscroll-2/#overscroll-backdrop-pseudo",
+        "priority": "P3"
+      },
+      {
         "name": ":overscroll-closed",
         "level": "draft",
+        "bcdKey": "css.selectors.overscroll-closed",
         "shipsIn": [],
         "spec": "https://drafts.csswg.org/css-overscroll-2/#selectordef-overscroll-closed",
         "priority": "P3"
@@ -3628,6 +3455,7 @@
       {
         "name": ":overscroll-open",
         "level": "draft",
+        "bcdKey": "css.selectors.overscroll-open",
         "shipsIn": [],
         "spec": "https://drafts.csswg.org/css-overscroll-2/#selectordef-overscroll-open",
         "priority": "P3"
@@ -3916,6 +3744,7 @@
           "chrome",
           "edge"
         ],
+        "baseline": "Limited",
         "spec": "https://wicg.github.io/install-element/#dfn-install",
         "priority": "P2"
       },
@@ -4898,53 +4727,8 @@
     "-webkit-text-stroke-width",
     "-webkit-touch-callout",
     "-webkit-user-drag",
-    "animation-trigger",
-    "baseline-source",
-    "caret-animation",
-    "column-height",
-    "column-wrap",
-    "corner-block-end-shape",
-    "corner-block-start-shape",
-    "corner-bottom-left-shape",
-    "corner-bottom-right-shape",
-    "corner-bottom-shape",
-    "corner-end-end-shape",
-    "corner-end-start-shape",
-    "corner-inline-end-shape",
-    "corner-inline-start-shape",
-    "corner-left-shape",
-    "corner-right-shape",
-    "corner-shape",
-    "corner-start-end-shape",
-    "corner-start-start-shape",
-    "corner-top-left-shape",
-    "corner-top-right-shape",
-    "corner-top-shape",
-    "dynamic-range-limit",
-    "font-width",
-    "interactivity",
-    "interest-delay",
-    "interest-delay-end",
-    "interest-delay-start",
-    "navigation",
-    "reading-flow",
-    "reading-order",
-    "scroll-initial-target",
-    "scroll-marker-group",
-    "scroll-target-group",
-    "stroke-color",
-    "text-autospace",
-    "text-decoration-inset",
-    "timeline-trigger",
-    "timeline-trigger-exit-range",
-    "timeline-trigger-exit-range-end",
-    "timeline-trigger-exit-range-start",
-    "timeline-trigger-name",
-    "timeline-trigger-range",
-    "timeline-trigger-range-end",
-    "timeline-trigger-range-start",
-    "timeline-trigger-source",
-    "trigger-scope",
-    "types"
+    "page-margin-safety",
+    "scroll-axis-lock",
+    "window-drag"
   ]
 }

@@ -1389,6 +1389,9 @@
             "CA158",
             "O141"
           ],
+          "status": {
+            "baseline": false
+          },
           "references": [
             {
               "name": "Specification",
@@ -1416,6 +1419,9 @@
         "CA158",
         "O141"
       ],
+      "status": {
+        "baseline": false
+      },
       "references": [
         {
           "name": "Specification",

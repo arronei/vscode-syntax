@@ -1,10 +1,10 @@
 {
   "title": "HTML features in the specs that ship in browsers but are missing from VS Code",
-  "generatedFrom": "latest.json (2026-12-02), kept P1+P2+preview",
+  "generatedFrom": "latest.json (2026-12-07), kept P1+P2+preview",
   "vscode": {
-    "version": "1.148.0",
-    "vscode-css-languageservice": "7.0.0-next.2",
-    "vscode-html-languageservice": "6.0.0-next.2"
+    "version": "1.149.0",
+    "vscode-css-languageservice": "7.0.0-next.4",
+    "vscode-html-languageservice": "6.0.0-next.3"
   },
   "elements": [
     {

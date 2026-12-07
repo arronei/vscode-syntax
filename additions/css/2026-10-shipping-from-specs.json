@@ -1,17 +1,17 @@
 {
   "title": "CSS features in the specs that ship in browsers but are missing from VS Code",
-  "generatedFrom": "latest.json (2026-12-02), kept P1+P2+preview",
+  "generatedFrom": "latest.json (2026-12-07), kept P1+P2+preview",
   "sources": {
     "mdn-data": "2.38.1",
-    "@mdn/browser-compat-data": "8.1.11",
-    "@webref/css": "8.8.1",
+    "@mdn/browser-compat-data": "8.1.12",
+    "@webref/css": "8.8.2",
     "@webref/elements": "2.9.2",
-    "web-features": "3.48.0"
+    "web-features": "3.49.0"
   },
   "vscode": {
-    "version": "1.148.0",
-    "vscode-css-languageservice": "7.0.0-next.2",
-    "vscode-html-languageservice": "6.0.0-next.2"
+    "version": "1.149.0",
+    "vscode-css-languageservice": "7.0.0-next.4",
+    "vscode-html-languageservice": "6.0.0-next.3"
   },
   "properties": [
     {
@@ -37,9 +37,6 @@
     },
     {
       "name": "border-right-radius"
-    },
-    {
-      "name": "border-shape"
     },
     {
       "name": "border-top-radius"
@@ -132,16 +129,7 @@
       "name": "corner-top-right"
     },
     {
-      "name": "flex-line-count"
-    },
-    {
-      "name": "frame-sizing"
-    },
-    {
       "name": "hyphenate-limit-lines"
-    },
-    {
-      "name": "link-parameters"
     },
     {
       "name": "max-size"
@@ -231,46 +219,13 @@
       "name": "rule-width"
     },
     {
-      "name": "scroll-axis-lock"
-    },
-    {
       "name": "text-autospace-size"
-    },
-    {
-      "name": "text-decoration-skip-spaces"
-    },
-    {
-      "name": "text-fit"
-    },
-    {
-      "name": "timeline-trigger-activation-range"
-    },
-    {
-      "name": "timeline-trigger-activation-range-end"
-    },
-    {
-      "name": "timeline-trigger-activation-range-start"
-    },
-    {
-      "name": "timeline-trigger-active-range"
-    },
-    {
-      "name": "timeline-trigger-active-range-end"
-    },
-    {
-      "name": "timeline-trigger-active-range-start"
     },
     {
       "name": "view-transition-group"
     },
     {
-      "name": "view-transition-scope"
-    },
-    {
       "name": "white-space-trim"
-    },
-    {
-      "name": "window-drag"
     },
     {
       "name": "wrap-inside"
@@ -300,6 +255,10 @@
     {
       "name": "::view-transition-group-children",
       "description": "Wraps the nested view transition groups of a captured element when `view-transition-group` nests them, so they can be clipped or styled together. Takes a view transition name."
+    },
+    {
+      "name": ":heading",
+      "description": "Matches elements that have a heading level, such as `<h1>`–`<h6>`. The functional form `:heading(2, 3)` matches only the listed levels."
     },
     {
       "name": ":heading",
