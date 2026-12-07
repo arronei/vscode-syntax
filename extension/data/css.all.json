@@ -4169,6 +4169,82 @@
       }
     },
     {
+      "name": "text-decoration-skip-spaces",
+      "level": "draft",
+      "syntax": "none | all | [ start || end ]",
+      "values": [
+        {
+          "name": "none",
+          "baseline": {
+            "status": "false"
+          }
+        },
+        {
+          "name": "all",
+          "baseline": {
+            "status": "false"
+          }
+        },
+        {
+          "name": "start",
+          "baseline": {
+            "status": "false"
+          }
+        },
+        {
+          "name": "end",
+          "baseline": {
+            "status": "false"
+          }
+        }
+      ],
+      "restrictions": [
+        "enum"
+      ],
+      "status": "experimental",
+      "baseline": {
+        "status": "false"
+      },
+      "references": [
+        {
+          "name": "Specification",
+          "url": "https://drafts.csswg.org/css-text-decor-4/#propdef-text-decoration-skip-spaces"
+        }
+      ],
+      "description": {
+        "kind": "markdown",
+        "value": "Defined in *CSS Text Decoration Module Level 4*.\n\nInitial value: `start end`. Applies to: all elements. Inherited: yes. Animation type: discrete."
+      }
+    },
+    {
+      "name": "timeline-trigger-range",
+      "level": "draft",
+      "syntax": "[ <'timeline-trigger-activation-range'> [ / <'timeline-trigger-active-range'> ]? ]#",
+      "values": [
+        {
+          "name": "normal"
+        },
+        {
+          "name": "auto"
+        }
+      ],
+      "restrictions": [
+        "length",
+        "percentage",
+        "enum"
+      ],
+      "references": [
+        {
+          "name": "Specification",
+          "url": "https://drafts.csswg.org/animation-triggers-1/#propdef-timeline-trigger-range"
+        }
+      ],
+      "description": {
+        "kind": "markdown",
+        "value": "Defined in *Animation Triggers*.\n\nShorthand property."
+      }
+    },
+    {
       "name": "view-transition-group",
       "level": "draft",
       "syntax": "normal | contain | nearest | <custom-ident>",

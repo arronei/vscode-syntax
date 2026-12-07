@@ -8,7 +8,7 @@ Level: which setting adds the item (see `tools/levels.mjs`). Baseline, standard 
 
 | Kind | Count | Baseline | Standard | Draft | Proprietary | Legacy |
 |---|---|---|---|---|---|---|
-| CSS properties | 81 | 1 | 0 | 73 | 0 | 7 |
+| CSS properties | 83 | 1 | 0 | 75 | 0 | 7 |
 | CSS at-rules | 1 | 0 | 0 | 1 | 0 | 0 |
 | CSS pseudo-classes | 7 | 0 | 0 | 7 | 0 | 0 |
 | CSS pseudo-elements | 5 | 0 | 0 | 5 | 0 | 0 |
@@ -91,6 +91,8 @@ Level: which setting adds the item (see `tools/levels.mjs`). Baseline, standard 
 | `rule-visibility-items` | draft | C149 | additions/css/2026-10-shipping-from-specs.json |
 | `rule-width` | draft | C149 | additions/css/2026-10-shipping-from-specs.json |
 | `text-autospace-size` | draft | — | additions/css/2026-10-shipping-from-specs.json |
+| `text-decoration-skip-spaces` | draft | — | additions/css/2026-10-shipping-from-specs.json |
+| `timeline-trigger-range` | draft | — | additions/css/2026-10-shipping-from-specs.json |
 | `view-transition-group` | draft | C140 | additions/css/2026-10-shipping-from-specs.json |
 | `white-space-trim` | draft | S27.3 | additions/css/2026-10-shipping-from-specs.json |
 | `wrap-inside` | draft | S27.3 | additions/css/2026-10-shipping-from-specs.json |

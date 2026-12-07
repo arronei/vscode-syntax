@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T22:45:00.334Z",
+  "generatedAt": "2026-12-07T23:08:41.049Z",
   "sources": {
     "mdn-data": "2.38.1",
     "@mdn/browser-compat-data": "8.1.12",
@@ -177,6 +177,9 @@
         "previewIn": [
           "safari"
         ],
+        "implementedIn": [
+          "safari"
+        ],
         "spec": "https://drafts.csswg.org/css-overflow-4/#propdef-block-ellipsis",
         "inSpec": true,
         "priority": "P3"
@@ -269,6 +272,9 @@
         "previewIn": [
           "safari"
         ],
+        "implementedIn": [
+          "safari"
+        ],
         "spec": "https://drafts.csswg.org/css-borders-4/#propdef-border-block-end-radius",
         "inSpec": true,
         "priority": "P3"
@@ -289,6 +295,9 @@
         "previewIn": [
           "safari"
         ],
+        "implementedIn": [
+          "safari"
+        ],
         "spec": "https://drafts.csswg.org/css-borders-4/#propdef-border-block-start-radius",
         "inSpec": true,
         "priority": "P3"
@@ -307,6 +316,9 @@
         "bcdKey": "css.properties.border-bottom-radius",
         "shipsIn": [],
         "previewIn": [
+          "safari"
+        ],
+        "implementedIn": [
           "safari"
         ],
         "spec": "https://drafts.csswg.org/css-borders-4/#propdef-border-bottom-radius",
@@ -353,6 +365,9 @@
         "previewIn": [
           "safari"
         ],
+        "implementedIn": [
+          "safari"
+        ],
         "spec": "https://drafts.csswg.org/css-borders-4/#propdef-border-inline-end-radius",
         "inSpec": true,
         "priority": "P3"
@@ -373,6 +388,9 @@
         "previewIn": [
           "safari"
         ],
+        "implementedIn": [
+          "safari"
+        ],
         "spec": "https://drafts.csswg.org/css-borders-4/#propdef-border-inline-start-radius",
         "inSpec": true,
         "priority": "P3"
@@ -391,6 +409,9 @@
         "bcdKey": "css.properties.border-left-radius",
         "shipsIn": [],
         "previewIn": [
+          "safari"
+        ],
+        "implementedIn": [
           "safari"
         ],
         "spec": "https://drafts.csswg.org/css-borders-4/#propdef-border-left-radius",
@@ -421,6 +442,9 @@
         "previewIn": [
           "safari"
         ],
+        "implementedIn": [
+          "safari"
+        ],
         "spec": "https://drafts.csswg.org/css-borders-4/#propdef-border-right-radius",
         "inSpec": true,
         "priority": "P3"
@@ -439,6 +463,9 @@
         "bcdKey": "css.properties.border-top-radius",
         "shipsIn": [],
         "previewIn": [
+          "safari"
+        ],
+        "implementedIn": [
           "safari"
         ],
         "spec": "https://drafts.csswg.org/css-borders-4/#propdef-border-top-radius",
@@ -504,6 +531,11 @@
           "edge",
           "safari"
         ],
+        "implementedIn": [
+          "chrome",
+          "edge",
+          "safari"
+        ],
         "inSpec": false,
         "priority": "P3"
       },
@@ -513,6 +545,10 @@
         "deprecated": true,
         "bcdKey": "css.properties.color-adjust",
         "shipsIn": [
+          "firefox",
+          "safari"
+        ],
+        "implementedIn": [
           "firefox",
           "safari"
         ],
@@ -526,6 +562,12 @@
         "level": "baseline",
         "bcdKey": "css.properties.color-interpolation",
         "shipsIn": [
+          "chrome",
+          "edge",
+          "firefox",
+          "safari"
+        ],
+        "implementedIn": [
           "chrome",
           "edge",
           "firefox",
@@ -547,6 +589,10 @@
           "chrome",
           "edge"
         ],
+        "implementedIn": [
+          "chrome",
+          "edge"
+        ],
         "inSpec": false,
         "priority": "P3"
       },
@@ -555,6 +601,10 @@
         "level": "draft",
         "bcdKey": "css.properties.column-rule-break",
         "shipsIn": [
+          "chrome",
+          "edge"
+        ],
+        "implementedIn": [
           "chrome",
           "edge"
         ],
@@ -572,6 +622,10 @@
           "chrome",
           "edge"
         ],
+        "implementedIn": [
+          "chrome",
+          "edge"
+        ],
         "baseline": "Limited",
         "spec": "https://drafts.csswg.org/css-gaps-1/#propdef-column-rule-inset",
         "inSpec": true,
@@ -582,6 +636,10 @@
         "level": "draft",
         "bcdKey": "css.properties.column-rule-inset-cap",
         "shipsIn": [
+          "chrome",
+          "edge"
+        ],
+        "implementedIn": [
           "chrome",
           "edge"
         ],
@@ -599,6 +657,10 @@
           "chrome",
           "edge"
         ],
+        "implementedIn": [
+          "chrome",
+          "edge"
+        ],
         "baseline": "Limited",
         "spec": "https://drafts.csswg.org/css-gaps-1/#propdef-column-rule-inset-cap-end",
         "mdn": "https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/column-rule-inset-cap-end",
@@ -610,6 +672,10 @@
         "level": "draft",
         "bcdKey": "css.properties.column-rule-inset-cap-start",
         "shipsIn": [
+          "chrome",
+          "edge"
+        ],
+        "implementedIn": [
           "chrome",
           "edge"
         ],
@@ -627,6 +693,10 @@
           "chrome",
           "edge"
         ],
+        "implementedIn": [
+          "chrome",
+          "edge"
+        ],
         "baseline": "Limited",
         "spec": "https://drafts.csswg.org/css-gaps-1/#propdef-column-rule-inset-end",
         "inSpec": true,
@@ -637,6 +707,10 @@
         "level": "draft",
         "bcdKey": "css.properties.column-rule-inset-junction",
         "shipsIn": [
+          "chrome",
+          "edge"
+        ],
+        "implementedIn": [
           "chrome",
           "edge"
         ],
@@ -654,6 +728,10 @@
           "chrome",
           "edge"
         ],
+        "implementedIn": [
+          "chrome",
+          "edge"
+        ],
         "baseline": "Limited",
         "spec": "https://drafts.csswg.org/css-gaps-1/#propdef-column-rule-inset-junction-end",
         "mdn": "https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/column-rule-inset-junction-end",
@@ -665,6 +743,10 @@
         "level": "draft",
         "bcdKey": "css.properties.column-rule-inset-junction-start",
         "shipsIn": [
+          "chrome",
+          "edge"
+        ],
+        "implementedIn": [
           "chrome",
           "edge"
         ],
@@ -682,6 +764,10 @@
           "chrome",
           "edge"
         ],
+        "implementedIn": [
+          "chrome",
+          "edge"
+        ],
         "baseline": "Limited",
         "spec": "https://drafts.csswg.org/css-gaps-1/#propdef-column-rule-inset-start",
         "inSpec": true,
@@ -692,6 +778,10 @@
         "level": "draft",
         "bcdKey": "css.properties.column-rule-visibility-items",
         "shipsIn": [
+          "chrome",
+          "edge"
+        ],
+        "implementedIn": [
           "chrome",
           "edge"
         ],
@@ -707,6 +797,9 @@
         "bcdKey": "css.properties.continue",
         "shipsIn": [],
         "previewIn": [
+          "safari"
+        ],
+        "implementedIn": [
           "safari"
         ],
         "spec": "https://drafts.csswg.org/css-overflow-4/#propdef-continue",
@@ -729,6 +822,10 @@
           "chrome",
           "edge"
         ],
+        "implementedIn": [
+          "chrome",
+          "edge"
+        ],
         "baseline": "Limited",
         "spec": "https://drafts.csswg.org/css-borders-4/#propdef-corner",
         "inSpec": true,
@@ -739,6 +836,10 @@
         "level": "draft",
         "bcdKey": "css.properties.corner-block-end",
         "shipsIn": [
+          "chrome",
+          "edge"
+        ],
+        "implementedIn": [
           "chrome",
           "edge"
         ],
@@ -755,6 +856,10 @@
           "chrome",
           "edge"
         ],
+        "implementedIn": [
+          "chrome",
+          "edge"
+        ],
         "baseline": "Limited",
         "spec": "https://drafts.csswg.org/css-borders-4/#propdef-corner-block-start",
         "inSpec": true,
@@ -765,6 +870,10 @@
         "level": "draft",
         "bcdKey": "css.properties.corner-bottom",
         "shipsIn": [
+          "chrome",
+          "edge"
+        ],
+        "implementedIn": [
           "chrome",
           "edge"
         ],
@@ -781,6 +890,10 @@
           "chrome",
           "edge"
         ],
+        "implementedIn": [
+          "chrome",
+          "edge"
+        ],
         "baseline": "Limited",
         "spec": "https://drafts.csswg.org/css-borders-4/#propdef-corner-bottom-left",
         "inSpec": true,
@@ -791,6 +904,10 @@
         "level": "draft",
         "bcdKey": "css.properties.corner-bottom-right",
         "shipsIn": [
+          "chrome",
+          "edge"
+        ],
+        "implementedIn": [
           "chrome",
           "edge"
         ],
@@ -807,6 +924,10 @@
           "chrome",
           "edge"
         ],
+        "implementedIn": [
+          "chrome",
+          "edge"
+        ],
         "baseline": "Limited",
         "spec": "https://drafts.csswg.org/css-borders-4/#propdef-corner-end-end",
         "inSpec": true,
@@ -817,6 +938,10 @@
         "level": "draft",
         "bcdKey": "css.properties.corner-end-start",
         "shipsIn": [
+          "chrome",
+          "edge"
+        ],
+        "implementedIn": [
           "chrome",
           "edge"
         ],
@@ -833,6 +958,10 @@
           "chrome",
           "edge"
         ],
+        "implementedIn": [
+          "chrome",
+          "edge"
+        ],
         "baseline": "Limited",
         "spec": "https://drafts.csswg.org/css-borders-4/#propdef-corner-inline-end",
         "inSpec": true,
@@ -843,6 +972,10 @@
         "level": "draft",
         "bcdKey": "css.properties.corner-inline-start",
         "shipsIn": [
+          "chrome",
+          "edge"
+        ],
+        "implementedIn": [
           "chrome",
           "edge"
         ],
@@ -859,6 +992,10 @@
           "chrome",
           "edge"
         ],
+        "implementedIn": [
+          "chrome",
+          "edge"
+        ],
         "baseline": "Limited",
         "spec": "https://drafts.csswg.org/css-borders-4/#propdef-corner-left",
         "inSpec": true,
@@ -869,6 +1006,10 @@
         "level": "draft",
         "bcdKey": "css.properties.corner-right",
         "shipsIn": [
+          "chrome",
+          "edge"
+        ],
+        "implementedIn": [
           "chrome",
           "edge"
         ],
@@ -885,6 +1026,10 @@
           "chrome",
           "edge"
         ],
+        "implementedIn": [
+          "chrome",
+          "edge"
+        ],
         "baseline": "Limited",
         "spec": "https://drafts.csswg.org/css-borders-4/#propdef-corner-start-end",
         "inSpec": true,
@@ -895,6 +1040,10 @@
         "level": "draft",
         "bcdKey": "css.properties.corner-start-start",
         "shipsIn": [
+          "chrome",
+          "edge"
+        ],
+        "implementedIn": [
           "chrome",
           "edge"
         ],
@@ -911,6 +1060,10 @@
           "chrome",
           "edge"
         ],
+        "implementedIn": [
+          "chrome",
+          "edge"
+        ],
         "baseline": "Limited",
         "spec": "https://drafts.csswg.org/css-borders-4/#propdef-corner-top",
         "inSpec": true,
@@ -924,6 +1077,10 @@
           "chrome",
           "edge"
         ],
+        "implementedIn": [
+          "chrome",
+          "edge"
+        ],
         "baseline": "Limited",
         "spec": "https://drafts.csswg.org/css-borders-4/#propdef-corner-top-left",
         "inSpec": true,
@@ -934,6 +1091,10 @@
         "level": "draft",
         "bcdKey": "css.properties.corner-top-right",
         "shipsIn": [
+          "chrome",
+          "edge"
+        ],
+        "implementedIn": [
           "chrome",
           "edge"
         ],
@@ -1088,6 +1249,10 @@
         "previewIn": [
           "firefox"
         ],
+        "implementedIn": [
+          "firefox",
+          "safari"
+        ],
         "baseline": "Limited",
         "spec": "https://drafts.csswg.org/css-grid-3/#propdef-fit-tolerance",
         "inSpec": true,
@@ -1170,6 +1335,9 @@
         "level": "draft",
         "bcdKey": "css.properties.hyphenate-limit-lines",
         "shipsIn": [
+          "safari"
+        ],
+        "implementedIn": [
           "safari"
         ],
         "baseline": "Limited",
@@ -1322,6 +1490,9 @@
         "previewIn": [
           "safari"
         ],
+        "implementedIn": [
+          "safari"
+        ],
         "spec": "https://drafts.csswg.org/css-sizing-4/#propdef-max-size",
         "inSpec": true,
         "priority": "P3"
@@ -1340,6 +1511,9 @@
         "bcdKey": "css.properties.min-size",
         "shipsIn": [],
         "previewIn": [
+          "safari"
+        ],
+        "implementedIn": [
           "safari"
         ],
         "spec": "https://drafts.csswg.org/css-sizing-4/#propdef-min-size",
@@ -1431,6 +1605,10 @@
         "level": "draft",
         "bcdKey": "css.properties.overscroll-container-type",
         "shipsIn": [],
+        "implementedIn": [
+          "chrome",
+          "edge"
+        ],
         "spec": "https://drafts.csswg.org/css-overscroll-2/#propdef-overscroll-container-type",
         "inSpec": true,
         "priority": "P3"
@@ -1555,6 +1733,10 @@
           "chrome",
           "edge"
         ],
+        "implementedIn": [
+          "chrome",
+          "edge"
+        ],
         "baseline": "Limited",
         "spec": "https://drafts.csswg.org/css-gaps-1/#propdef-row-rule",
         "mdn": "https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/row-rule",
@@ -1566,6 +1748,10 @@
         "level": "draft",
         "bcdKey": "css.properties.row-rule-break",
         "shipsIn": [
+          "chrome",
+          "edge"
+        ],
+        "implementedIn": [
           "chrome",
           "edge"
         ],
@@ -1583,6 +1769,10 @@
           "chrome",
           "edge"
         ],
+        "implementedIn": [
+          "chrome",
+          "edge"
+        ],
         "baseline": "Limited",
         "spec": "https://drafts.csswg.org/css-gaps-1/#propdef-row-rule-color",
         "mdn": "https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/row-rule-color",
@@ -1597,6 +1787,10 @@
           "chrome",
           "edge"
         ],
+        "implementedIn": [
+          "chrome",
+          "edge"
+        ],
         "baseline": "Limited",
         "spec": "https://drafts.csswg.org/css-gaps-1/#propdef-row-rule-inset",
         "inSpec": true,
@@ -1607,6 +1801,10 @@
         "level": "draft",
         "bcdKey": "css.properties.row-rule-inset-cap",
         "shipsIn": [
+          "chrome",
+          "edge"
+        ],
+        "implementedIn": [
           "chrome",
           "edge"
         ],
@@ -1624,6 +1822,10 @@
           "chrome",
           "edge"
         ],
+        "implementedIn": [
+          "chrome",
+          "edge"
+        ],
         "baseline": "Limited",
         "spec": "https://drafts.csswg.org/css-gaps-1/#propdef-row-rule-inset-cap-end",
         "mdn": "https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/row-rule-inset-cap-end",
@@ -1635,6 +1837,10 @@
         "level": "draft",
         "bcdKey": "css.properties.row-rule-inset-cap-start",
         "shipsIn": [
+          "chrome",
+          "edge"
+        ],
+        "implementedIn": [
           "chrome",
           "edge"
         ],
@@ -1652,6 +1858,10 @@
           "chrome",
           "edge"
         ],
+        "implementedIn": [
+          "chrome",
+          "edge"
+        ],
         "baseline": "Limited",
         "spec": "https://drafts.csswg.org/css-gaps-1/#propdef-row-rule-inset-end",
         "inSpec": true,
@@ -1662,6 +1872,10 @@
         "level": "draft",
         "bcdKey": "css.properties.row-rule-inset-junction",
         "shipsIn": [
+          "chrome",
+          "edge"
+        ],
+        "implementedIn": [
           "chrome",
           "edge"
         ],
@@ -1679,6 +1893,10 @@
           "chrome",
           "edge"
         ],
+        "implementedIn": [
+          "chrome",
+          "edge"
+        ],
         "baseline": "Limited",
         "spec": "https://drafts.csswg.org/css-gaps-1/#propdef-row-rule-inset-junction-end",
         "mdn": "https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/row-rule-inset-junction-end",
@@ -1690,6 +1908,10 @@
         "level": "draft",
         "bcdKey": "css.properties.row-rule-inset-junction-start",
         "shipsIn": [
+          "chrome",
+          "edge"
+        ],
+        "implementedIn": [
           "chrome",
           "edge"
         ],
@@ -1707,6 +1929,10 @@
           "chrome",
           "edge"
         ],
+        "implementedIn": [
+          "chrome",
+          "edge"
+        ],
         "baseline": "Limited",
         "spec": "https://drafts.csswg.org/css-gaps-1/#propdef-row-rule-inset-start",
         "inSpec": true,
@@ -1717,6 +1943,10 @@
         "level": "draft",
         "bcdKey": "css.properties.row-rule-style",
         "shipsIn": [
+          "chrome",
+          "edge"
+        ],
+        "implementedIn": [
           "chrome",
           "edge"
         ],
@@ -1734,6 +1964,10 @@
           "chrome",
           "edge"
         ],
+        "implementedIn": [
+          "chrome",
+          "edge"
+        ],
         "baseline": "Limited",
         "spec": "https://drafts.csswg.org/css-gaps-1/#propdef-row-rule-visibility-items",
         "mdn": "https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/row-rule-visibility-items",
@@ -1745,6 +1979,10 @@
         "level": "draft",
         "bcdKey": "css.properties.row-rule-width",
         "shipsIn": [
+          "chrome",
+          "edge"
+        ],
+        "implementedIn": [
           "chrome",
           "edge"
         ],
@@ -1762,6 +2000,10 @@
           "chrome",
           "edge"
         ],
+        "implementedIn": [
+          "chrome",
+          "edge"
+        ],
         "baseline": "Limited",
         "spec": "https://drafts.csswg.org/css-gaps-1/#propdef-rule",
         "mdn": "https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/rule",
@@ -1773,6 +2015,10 @@
         "level": "draft",
         "bcdKey": "css.properties.rule-break",
         "shipsIn": [
+          "chrome",
+          "edge"
+        ],
+        "implementedIn": [
           "chrome",
           "edge"
         ],
@@ -1790,6 +2036,10 @@
           "chrome",
           "edge"
         ],
+        "implementedIn": [
+          "chrome",
+          "edge"
+        ],
         "baseline": "Limited",
         "spec": "https://drafts.csswg.org/css-gaps-1/#propdef-rule-color",
         "mdn": "https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/rule-color",
@@ -1804,6 +2054,10 @@
           "chrome",
           "edge"
         ],
+        "implementedIn": [
+          "chrome",
+          "edge"
+        ],
         "baseline": "Limited",
         "spec": "https://drafts.csswg.org/css-gaps-1/#propdef-rule-inset",
         "inSpec": true,
@@ -1814,6 +2068,10 @@
         "level": "draft",
         "bcdKey": "css.properties.rule-inset-cap",
         "shipsIn": [
+          "chrome",
+          "edge"
+        ],
+        "implementedIn": [
           "chrome",
           "edge"
         ],
@@ -1831,6 +2089,10 @@
           "chrome",
           "edge"
         ],
+        "implementedIn": [
+          "chrome",
+          "edge"
+        ],
         "baseline": "Limited",
         "spec": "https://drafts.csswg.org/css-gaps-1/#propdef-rule-inset-end",
         "inSpec": true,
@@ -1841,6 +2103,10 @@
         "level": "draft",
         "bcdKey": "css.properties.rule-inset-junction",
         "shipsIn": [
+          "chrome",
+          "edge"
+        ],
+        "implementedIn": [
           "chrome",
           "edge"
         ],
@@ -1858,6 +2124,10 @@
           "chrome",
           "edge"
         ],
+        "implementedIn": [
+          "chrome",
+          "edge"
+        ],
         "baseline": "Limited",
         "spec": "https://drafts.csswg.org/css-gaps-1/#propdef-rule-inset-start",
         "inSpec": true,
@@ -1868,6 +2138,10 @@
         "level": "draft",
         "bcdKey": "css.properties.rule-overlap",
         "shipsIn": [
+          "chrome",
+          "edge"
+        ],
+        "implementedIn": [
           "chrome",
           "edge"
         ],
@@ -1885,6 +2159,10 @@
           "chrome",
           "edge"
         ],
+        "implementedIn": [
+          "chrome",
+          "edge"
+        ],
         "baseline": "Limited",
         "spec": "https://drafts.csswg.org/css-gaps-1/#propdef-rule-style",
         "mdn": "https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/rule-style",
@@ -1899,6 +2177,10 @@
           "chrome",
           "edge"
         ],
+        "implementedIn": [
+          "chrome",
+          "edge"
+        ],
         "baseline": "Limited",
         "spec": "https://drafts.csswg.org/css-gaps-1/#propdef-rule-visibility-items",
         "mdn": "https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/rule-visibility-items",
@@ -1910,6 +2192,10 @@
         "level": "draft",
         "bcdKey": "css.properties.rule-width",
         "shipsIn": [
+          "chrome",
+          "edge"
+        ],
+        "implementedIn": [
           "chrome",
           "edge"
         ],
@@ -1980,6 +2266,10 @@
         "level": "standard",
         "bcdKey": "css.properties.speak",
         "shipsIn": [],
+        "implementedIn": [
+          "chrome",
+          "edge"
+        ],
         "baseline": "Limited",
         "spec": "https://drafts.csswg.org/css-speech-1/#propdef-speak",
         "inSpec": true,
@@ -2105,6 +2395,9 @@
         "previewIn": [
           "firefox"
         ],
+        "implementedIn": [
+          "firefox"
+        ],
         "spec": "https://drafts.csswg.org/css-text-4/#propdef-text-autospace-size",
         "mdn": "https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/text-autospace-size",
         "inSpec": true,
@@ -2131,6 +2424,9 @@
         "level": "draft",
         "bcdKey": "css.properties.text-decoration-skip-spaces",
         "shipsIn": [],
+        "implementedIn": [
+          "chrome"
+        ],
         "baseline": "Limited",
         "spec": "https://drafts.csswg.org/css-text-decor-4/#propdef-text-decoration-skip-spaces",
         "inSpec": true,
@@ -2175,6 +2471,11 @@
         "nonStandard": true,
         "bcdKey": "css.properties.user-modify",
         "shipsIn": [],
+        "implementedIn": [
+          "chrome",
+          "edge",
+          "safari"
+        ],
         "mdn": "https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/user-modify",
         "inSpec": false,
         "priority": "P3"
@@ -2184,6 +2485,10 @@
         "level": "draft",
         "bcdKey": "css.properties.view-transition-group",
         "shipsIn": [
+          "chrome",
+          "edge"
+        ],
+        "implementedIn": [
           "chrome",
           "edge"
         ],
@@ -2262,6 +2567,9 @@
         "shipsIn": [
           "safari"
         ],
+        "implementedIn": [
+          "safari"
+        ],
         "baseline": "Limited",
         "spec": "https://drafts.csswg.org/css-text-4/#propdef-white-space-trim",
         "inSpec": true,
@@ -2304,6 +2612,9 @@
         "level": "draft",
         "bcdKey": "css.properties.wrap-inside",
         "shipsIn": [
+          "safari"
+        ],
+        "implementedIn": [
           "safari"
         ],
         "baseline": "Limited",
@@ -2369,6 +2680,10 @@
           "chrome",
           "edge"
         ],
+        "implementedIn": [
+          "chrome",
+          "edge"
+        ],
         "inSpec": false,
         "priority": "P3"
       },
@@ -2402,6 +2717,11 @@
         "nonStandard": true,
         "bcdKey": "css.properties.-webkit-border-horizontal-spacing",
         "shipsIn": [
+          "chrome",
+          "edge",
+          "safari"
+        ],
+        "implementedIn": [
           "chrome",
           "edge",
           "safari"
@@ -2443,6 +2763,11 @@
           "edge",
           "safari"
         ],
+        "implementedIn": [
+          "chrome",
+          "edge",
+          "safari"
+        ],
         "inSpec": false,
         "priority": "P3"
       },
@@ -2462,6 +2787,9 @@
         "shipsIn": [
           "safari"
         ],
+        "implementedIn": [
+          "safari"
+        ],
         "inSpec": false,
         "priority": "P3"
       },
@@ -2473,6 +2801,9 @@
         "shipsIn": [
           "safari"
         ],
+        "implementedIn": [
+          "safari"
+        ],
         "inSpec": false,
         "priority": "P3"
       },
@@ -2482,6 +2813,9 @@
         "nonStandard": true,
         "bcdKey": "css.properties.-webkit-cursor-visibility",
         "shipsIn": [
+          "safari"
+        ],
+        "implementedIn": [
           "safari"
         ],
         "inSpec": false,
@@ -2551,6 +2885,9 @@
         "shipsIn": [
           "safari"
         ],
+        "implementedIn": [
+          "safari"
+        ],
         "inSpec": false,
         "priority": "P3"
       },
@@ -2560,6 +2897,9 @@
         "nonStandard": true,
         "bcdKey": "css.properties.-webkit-hyphenate-limit-before",
         "shipsIn": [
+          "safari"
+        ],
+        "implementedIn": [
           "safari"
         ],
         "inSpec": false,
@@ -2581,6 +2921,9 @@
         "shipsIn": [
           "safari"
         ],
+        "implementedIn": [
+          "safari"
+        ],
         "inSpec": false,
         "priority": "P3"
       },
@@ -2590,6 +2933,9 @@
         "nonStandard": true,
         "bcdKey": "css.properties.-webkit-line-box-contain",
         "shipsIn": [
+          "safari"
+        ],
+        "implementedIn": [
           "safari"
         ],
         "inSpec": false,
@@ -2603,6 +2949,9 @@
         "shipsIn": [
           "safari"
         ],
+        "implementedIn": [
+          "safari"
+        ],
         "inSpec": false,
         "priority": "P3"
       },
@@ -2614,6 +2963,9 @@
         "shipsIn": [
           "safari"
         ],
+        "implementedIn": [
+          "safari"
+        ],
         "inSpec": false,
         "priority": "P3"
       },
@@ -2623,6 +2975,11 @@
         "nonStandard": true,
         "bcdKey": "css.properties.-webkit-locale",
         "shipsIn": [
+          "chrome",
+          "edge",
+          "safari"
+        ],
+        "implementedIn": [
           "chrome",
           "edge",
           "safari"
@@ -2640,6 +2997,11 @@
           "edge",
           "safari"
         ],
+        "implementedIn": [
+          "chrome",
+          "edge",
+          "safari"
+        ],
         "inSpec": false,
         "priority": "P3"
       },
@@ -2653,6 +3015,11 @@
           "edge",
           "safari"
         ],
+        "implementedIn": [
+          "chrome",
+          "edge",
+          "safari"
+        ],
         "inSpec": false,
         "priority": "P3"
       },
@@ -2662,6 +3029,11 @@
         "nonStandard": true,
         "bcdKey": "css.properties.-webkit-mask-box-image",
         "shipsIn": [
+          "chrome",
+          "edge",
+          "safari"
+        ],
+        "implementedIn": [
           "chrome",
           "edge",
           "safari"
@@ -2719,6 +3091,9 @@
         "shipsIn": [
           "safari"
         ],
+        "implementedIn": [
+          "safari"
+        ],
         "inSpec": false,
         "priority": "P3"
       },
@@ -2728,6 +3103,11 @@
         "nonStandard": true,
         "bcdKey": "css.properties.-webkit-max-logical-height",
         "shipsIn": [
+          "chrome",
+          "edge",
+          "safari"
+        ],
+        "implementedIn": [
           "chrome",
           "edge",
           "safari"
@@ -2745,6 +3125,11 @@
           "edge",
           "safari"
         ],
+        "implementedIn": [
+          "chrome",
+          "edge",
+          "safari"
+        ],
         "inSpec": false,
         "priority": "P3"
       },
@@ -2758,6 +3143,11 @@
           "edge",
           "safari"
         ],
+        "implementedIn": [
+          "chrome",
+          "edge",
+          "safari"
+        ],
         "inSpec": false,
         "priority": "P3"
       },
@@ -2767,6 +3157,11 @@
         "nonStandard": true,
         "bcdKey": "css.properties.-webkit-min-logical-width",
         "shipsIn": [
+          "chrome",
+          "edge",
+          "safari"
+        ],
+        "implementedIn": [
           "chrome",
           "edge",
           "safari"
@@ -2792,6 +3187,11 @@
           "edge",
           "safari"
         ],
+        "implementedIn": [
+          "chrome",
+          "edge",
+          "safari"
+        ],
         "inSpec": false,
         "priority": "P3"
       },
@@ -2801,6 +3201,11 @@
         "nonStandard": true,
         "bcdKey": "css.properties.-webkit-perspective-origin-y",
         "shipsIn": [
+          "chrome",
+          "edge",
+          "safari"
+        ],
+        "implementedIn": [
           "chrome",
           "edge",
           "safari"
@@ -2818,6 +3223,11 @@
           "edge",
           "safari"
         ],
+        "implementedIn": [
+          "chrome",
+          "edge",
+          "safari"
+        ],
         "inSpec": false,
         "priority": "P3"
       },
@@ -2831,6 +3241,11 @@
           "edge",
           "safari"
         ],
+        "implementedIn": [
+          "chrome",
+          "edge",
+          "safari"
+        ],
         "inSpec": false,
         "priority": "P3"
       },
@@ -2840,6 +3255,10 @@
         "nonStandard": true,
         "bcdKey": "css.properties.-webkit-text-decorations-in-effect",
         "shipsIn": [
+          "chrome",
+          "edge"
+        ],
+        "implementedIn": [
           "chrome",
           "edge"
         ],
@@ -2857,6 +3276,12 @@
           "firefox",
           "safari"
         ],
+        "implementedIn": [
+          "chrome",
+          "edge",
+          "firefox",
+          "safari"
+        ],
         "baseline": "All 4 browsers",
         "mdn": "https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/-webkit-text-security",
         "inSpec": false,
@@ -2868,6 +3293,9 @@
         "nonStandard": true,
         "bcdKey": "css.properties.-webkit-text-zoom",
         "shipsIn": [
+          "safari"
+        ],
+        "implementedIn": [
           "safari"
         ],
         "inSpec": false,
@@ -2887,6 +3315,10 @@
         "level": "draft",
         "bcdKey": "css.at-rules.apply",
         "shipsIn": [],
+        "implementedIn": [
+          "chrome",
+          "edge"
+        ],
         "baseline": "Limited",
         "spec": "https://drafts.csswg.org/css-mixins-1/#at-ruledef-apply",
         "priority": "P3"
@@ -2945,6 +3377,10 @@
         "level": "draft",
         "bcdKey": "css.at-rules.contents",
         "shipsIn": [],
+        "implementedIn": [
+          "chrome",
+          "edge"
+        ],
         "baseline": "Limited",
         "spec": "https://drafts.csswg.org/css-mixins-1/#at-ruledef-contents",
         "priority": "P3"
@@ -2954,6 +3390,9 @@
         "level": "draft",
         "bcdKey": "css.at-rules.custom-media",
         "shipsIn": [],
+        "implementedIn": [
+          "firefox"
+        ],
         "baseline": "Limited",
         "spec": "https://drafts.csswg.org/mediaqueries-5/#at-ruledef-custom-media",
         "mdn": "https://developer.mozilla.org/docs/Web/CSS/Reference/At-rules/@custom-media",
@@ -2985,6 +3424,11 @@
         "level": "draft",
         "bcdKey": "css.at-rules.function",
         "shipsIn": [
+          "chrome",
+          "edge",
+          "safari"
+        ],
+        "implementedIn": [
           "chrome",
           "edge",
           "safari"
@@ -3034,6 +3478,10 @@
         "level": "draft",
         "bcdKey": "css.at-rules.mixin",
         "shipsIn": [],
+        "implementedIn": [
+          "chrome",
+          "edge"
+        ],
         "baseline": "Limited",
         "spec": "https://drafts.csswg.org/css-mixins-1/#at-ruledef-mixin",
         "priority": "P3"
@@ -3057,6 +3505,10 @@
         "level": "draft",
         "bcdKey": "css.at-rules.private",
         "shipsIn": [],
+        "implementedIn": [
+          "chrome",
+          "edge"
+        ],
         "baseline": "Limited",
         "spec": "https://drafts.csswg.org/css-mixins-1/#private",
         "priority": "P3"
@@ -3182,6 +3634,9 @@
         "shipsIn": [
           "safari"
         ],
+        "implementedIn": [
+          "safari"
+        ],
         "baseline": "Limited",
         "spec": "https://drafts.csswg.org/css-forms-1/#selectordef-field-content",
         "priority": "P2"
@@ -3198,6 +3653,10 @@
         "level": "draft",
         "bcdKey": "css.selectors.interest-button",
         "shipsIn": [
+          "chrome",
+          "edge"
+        ],
+        "implementedIn": [
           "chrome",
           "edge"
         ],
@@ -3227,6 +3686,10 @@
           "chrome",
           "edge"
         ],
+        "implementedIn": [
+          "chrome",
+          "edge"
+        ],
         "baseline": "Limited",
         "spec": "https://drafts.csswg.org/css-overflow-5/#selectordef-scroll-button---scroll-button-direction",
         "mdn": "https://developer.mozilla.org/docs/Web/CSS/Reference/Selectors/::scroll-button",
@@ -3237,6 +3700,10 @@
         "level": "draft",
         "bcdKey": "css.selectors.search-text",
         "shipsIn": [
+          "chrome",
+          "edge"
+        ],
+        "implementedIn": [
           "chrome",
           "edge"
         ],
@@ -3294,6 +3761,10 @@
           "chrome",
           "edge"
         ],
+        "implementedIn": [
+          "chrome",
+          "edge"
+        ],
         "spec": "https://drafts.csswg.org/css-view-transitions-2/#selectordef-view-transition-group-children",
         "priority": "P2"
       },
@@ -3319,6 +3790,10 @@
           "firefox",
           "safari"
         ],
+        "implementedIn": [
+          "firefox",
+          "safari"
+        ],
         "baseline": "Limited",
         "spec": "https://drafts.csswg.org/selectors-5/#heading-functional-pseudo",
         "mdn": "https://developer.mozilla.org/docs/Web/CSS/Reference/Selectors/:heading",
@@ -3329,6 +3804,9 @@
         "level": "draft",
         "bcdKey": "css.selectors.headingfunction",
         "shipsIn": [
+          "firefox"
+        ],
+        "implementedIn": [
           "firefox"
         ],
         "baseline": "Limited",
@@ -3350,6 +3828,10 @@
           "chrome",
           "edge"
         ],
+        "implementedIn": [
+          "chrome",
+          "edge"
+        ],
         "baseline": "Limited",
         "spec": "https://drafts.csswg.org/selectors-5/#selectordef-interest-source",
         "mdn": "https://developer.mozilla.org/docs/Web/CSS/Reference/Selectors/:interest-source",
@@ -3360,6 +3842,10 @@
         "level": "draft",
         "bcdKey": "css.selectors.interest-target",
         "shipsIn": [
+          "chrome",
+          "edge"
+        ],
+        "implementedIn": [
           "chrome",
           "edge"
         ],
@@ -3394,6 +3880,10 @@
         "level": "draft",
         "bcdKey": "css.selectors.navigation-source",
         "shipsIn": [
+          "chrome",
+          "edge"
+        ],
+        "implementedIn": [
           "chrome",
           "edge"
         ],
@@ -3441,6 +3931,10 @@
         "level": "draft",
         "bcdKey": "css.selectors.overscroll-backdrop",
         "shipsIn": [],
+        "implementedIn": [
+          "chrome",
+          "edge"
+        ],
         "spec": "https://drafts.csswg.org/css-overscroll-2/#overscroll-backdrop-pseudo",
         "priority": "P3"
       },
@@ -3449,6 +3943,10 @@
         "level": "draft",
         "bcdKey": "css.selectors.overscroll-closed",
         "shipsIn": [],
+        "implementedIn": [
+          "chrome",
+          "edge"
+        ],
         "spec": "https://drafts.csswg.org/css-overscroll-2/#selectordef-overscroll-closed",
         "priority": "P3"
       },
@@ -3457,6 +3955,10 @@
         "level": "draft",
         "bcdKey": "css.selectors.overscroll-open",
         "shipsIn": [],
+        "implementedIn": [
+          "chrome",
+          "edge"
+        ],
         "spec": "https://drafts.csswg.org/css-overscroll-2/#selectordef-overscroll-open",
         "priority": "P3"
       },
@@ -3510,6 +4012,10 @@
           "chrome",
           "edge"
         ],
+        "implementedIn": [
+          "chrome",
+          "edge"
+        ],
         "baseline": "Limited",
         "spec": "https://drafts.csswg.org/css-overflow-5/#selectordef-target-after",
         "mdn": "https://developer.mozilla.org/docs/Web/CSS/Reference/Selectors/:target-after",
@@ -3520,6 +4026,10 @@
         "level": "draft",
         "bcdKey": "css.selectors.target-before",
         "shipsIn": [
+          "chrome",
+          "edge"
+        ],
+        "implementedIn": [
           "chrome",
           "edge"
         ],
@@ -3543,6 +4053,9 @@
         "shipsIn": [
           "firefox"
         ],
+        "implementedIn": [
+          "firefox"
+        ],
         "mdn": "https://developer.mozilla.org/docs/Web/CSS/Reference/Selectors/::-moz-color-swatch",
         "priority": "P3"
       },
@@ -3552,6 +4065,9 @@
         "nonStandard": true,
         "bcdKey": "css.selectors.-moz-meter-bar",
         "shipsIn": [
+          "firefox"
+        ],
+        "implementedIn": [
           "firefox"
         ],
         "mdn": "https://developer.mozilla.org/docs/Web/CSS/Reference/Selectors/::-moz-meter-bar",
@@ -3567,6 +4083,11 @@
           "edge",
           "safari"
         ],
+        "implementedIn": [
+          "chrome",
+          "edge",
+          "safari"
+        ],
         "mdn": "https://developer.mozilla.org/docs/Web/CSS/Reference/Selectors/::-webkit-meter-inner-element",
         "priority": "P3"
       }
@@ -3578,6 +4099,12 @@
         "deprecated": true,
         "bcdKey": "html.elements.acronym",
         "shipsIn": [
+          "chrome",
+          "edge",
+          "firefox",
+          "safari"
+        ],
+        "implementedIn": [
           "chrome",
           "edge",
           "firefox",
@@ -3620,6 +4147,12 @@
           "firefox",
           "safari"
         ],
+        "implementedIn": [
+          "chrome",
+          "edge",
+          "firefox",
+          "safari"
+        ],
         "baseline": "All 4 browsers",
         "spec": "https://html.spec.whatwg.org/multipage/obsolete.html#big",
         "mdn": "https://developer.mozilla.org/docs/Web/HTML/Reference/Elements/big",
@@ -3640,6 +4173,10 @@
           "chrome",
           "edge"
         ],
+        "implementedIn": [
+          "chrome",
+          "edge"
+        ],
         "spec": "https://w3c.github.io/mediacapture-extensions/#the-camera-html-element",
         "priority": "P2"
       },
@@ -3649,6 +4186,12 @@
         "deprecated": true,
         "bcdKey": "html.elements.center",
         "shipsIn": [
+          "chrome",
+          "edge",
+          "firefox",
+          "safari"
+        ],
+        "implementedIn": [
           "chrome",
           "edge",
           "firefox",
@@ -3670,6 +4213,12 @@
           "firefox",
           "safari"
         ],
+        "implementedIn": [
+          "chrome",
+          "edge",
+          "firefox",
+          "safari"
+        ],
         "baseline": "All 4 browsers",
         "spec": "https://html.spec.whatwg.org/multipage/obsolete.html#dir",
         "mdn": "https://developer.mozilla.org/docs/Web/HTML/Reference/Elements/dir",
@@ -3681,6 +4230,12 @@
         "deprecated": true,
         "bcdKey": "html.elements.font",
         "shipsIn": [
+          "chrome",
+          "edge",
+          "firefox",
+          "safari"
+        ],
+        "implementedIn": [
           "chrome",
           "edge",
           "firefox",
@@ -3702,6 +4257,12 @@
           "firefox",
           "safari"
         ],
+        "implementedIn": [
+          "chrome",
+          "edge",
+          "firefox",
+          "safari"
+        ],
         "baseline": "All 4 browsers",
         "spec": "https://html.spec.whatwg.org/multipage/obsolete.html#frame",
         "mdn": "https://developer.mozilla.org/docs/Web/HTML/Reference/Elements/frame",
@@ -3713,6 +4274,12 @@
         "deprecated": true,
         "bcdKey": "html.elements.frameset",
         "shipsIn": [
+          "chrome",
+          "edge",
+          "firefox",
+          "safari"
+        ],
+        "implementedIn": [
           "chrome",
           "edge",
           "firefox",
@@ -3731,6 +4298,10 @@
           "chrome",
           "edge"
         ],
+        "implementedIn": [
+          "chrome",
+          "edge"
+        ],
         "baseline": "Limited",
         "spec": "https://wicg.github.io/PEPC/geolocation-element.html#elementdef-geolocation",
         "mdn": "https://developer.mozilla.org/docs/Web/HTML/Reference/Elements/geolocation",
@@ -3741,6 +4312,10 @@
         "level": "draft",
         "bcdKey": "html.elements.install",
         "shipsIn": [
+          "chrome",
+          "edge"
+        ],
+        "implementedIn": [
           "chrome",
           "edge"
         ],
@@ -3780,6 +4355,12 @@
           "firefox",
           "safari"
         ],
+        "implementedIn": [
+          "chrome",
+          "edge",
+          "firefox",
+          "safari"
+        ],
         "baseline": "All 4 browsers",
         "spec": "https://html.spec.whatwg.org/multipage/obsolete.html#the-marquee-element",
         "mdn": "https://developer.mozilla.org/docs/Web/HTML/Reference/Elements/marquee",
@@ -3800,6 +4381,10 @@
           "chrome",
           "edge"
         ],
+        "implementedIn": [
+          "chrome",
+          "edge"
+        ],
         "spec": "https://w3c.github.io/mediacapture-extensions/#the-microphone-html-element",
         "priority": "P2"
       },
@@ -3808,6 +4393,9 @@
         "level": "draft",
         "bcdKey": "html.elements.model",
         "shipsIn": [
+          "safari"
+        ],
+        "implementedIn": [
           "safari"
         ],
         "spec": "https://immersive-web.github.io/model-element/#elementdef-model",
@@ -3838,6 +4426,12 @@
           "firefox",
           "safari"
         ],
+        "implementedIn": [
+          "chrome",
+          "edge",
+          "firefox",
+          "safari"
+        ],
         "baseline": "All 4 browsers",
         "spec": "https://html.spec.whatwg.org/multipage/obsolete.html#nobr",
         "mdn": "https://developer.mozilla.org/docs/Web/HTML/Reference/Elements/nobr",
@@ -3849,6 +4443,12 @@
         "deprecated": true,
         "bcdKey": "html.elements.noembed",
         "shipsIn": [
+          "chrome",
+          "edge",
+          "firefox",
+          "safari"
+        ],
+        "implementedIn": [
           "chrome",
           "edge",
           "firefox",
@@ -3870,6 +4470,12 @@
           "firefox",
           "safari"
         ],
+        "implementedIn": [
+          "chrome",
+          "edge",
+          "firefox",
+          "safari"
+        ],
         "baseline": "All 4 browsers",
         "spec": "https://html.spec.whatwg.org/multipage/obsolete.html#noframes",
         "mdn": "https://developer.mozilla.org/docs/Web/HTML/Reference/Elements/noframes",
@@ -3886,6 +4492,12 @@
           "firefox",
           "safari"
         ],
+        "implementedIn": [
+          "chrome",
+          "edge",
+          "firefox",
+          "safari"
+        ],
         "baseline": "All 4 browsers",
         "spec": "https://html.spec.whatwg.org/multipage/obsolete.html#plaintext",
         "mdn": "https://developer.mozilla.org/docs/Web/HTML/Reference/Elements/plaintext",
@@ -3897,6 +4509,12 @@
         "deprecated": true,
         "bcdKey": "html.elements.rtc",
         "shipsIn": [
+          "chrome",
+          "edge",
+          "firefox",
+          "safari"
+        ],
+        "implementedIn": [
           "chrome",
           "edge",
           "firefox",
@@ -3925,6 +4543,12 @@
           "firefox",
           "safari"
         ],
+        "implementedIn": [
+          "chrome",
+          "edge",
+          "firefox",
+          "safari"
+        ],
         "baseline": "All 4 browsers",
         "spec": "https://html.spec.whatwg.org/multipage/obsolete.html#strike",
         "mdn": "https://developer.mozilla.org/docs/Web/HTML/Reference/Elements/strike",
@@ -3936,6 +4560,12 @@
         "deprecated": true,
         "bcdKey": "html.elements.tt",
         "shipsIn": [
+          "chrome",
+          "edge",
+          "firefox",
+          "safari"
+        ],
+        "implementedIn": [
           "chrome",
           "edge",
           "firefox",
@@ -3954,6 +4584,10 @@
           "chrome",
           "edge"
         ],
+        "implementedIn": [
+          "chrome",
+          "edge"
+        ],
         "spec": "https://w3c.github.io/mediacapture-extensions/#the-usermedia-html-element",
         "priority": "P2"
       },
@@ -3963,6 +4597,12 @@
         "deprecated": true,
         "bcdKey": "html.elements.xmp",
         "shipsIn": [
+          "chrome",
+          "edge",
+          "firefox",
+          "safari"
+        ],
+        "implementedIn": [
           "chrome",
           "edge",
           "firefox",
@@ -3982,6 +4622,9 @@
         "shipsIn": [
           "safari"
         ],
+        "implementedIn": [
+          "safari"
+        ],
         "baseline": "Limited",
         "spec": "https://privacycg.github.io/private-click-measurement/#dom-htmlanchorelement-attributionsourceid",
         "priority": "P2"
@@ -3994,6 +4637,9 @@
         "shipsIn": [
           "chrome"
         ],
+        "implementedIn": [
+          "chrome"
+        ],
         "priority": "P3"
       },
       {
@@ -4002,6 +4648,10 @@
         "nonStandard": true,
         "bcdKey": "html.elements.a.interestfor",
         "shipsIn": [
+          "chrome",
+          "edge"
+        ],
+        "implementedIn": [
           "chrome",
           "edge"
         ],
@@ -4017,6 +4667,10 @@
           "chrome",
           "edge"
         ],
+        "implementedIn": [
+          "chrome",
+          "edge"
+        ],
         "baseline": "Limited",
         "priority": "P3"
       },
@@ -4025,6 +4679,12 @@
         "level": "baseline",
         "bcdKey": "html.elements.area.referrerpolicy",
         "shipsIn": [
+          "chrome",
+          "edge",
+          "firefox",
+          "safari"
+        ],
+        "implementedIn": [
           "chrome",
           "edge",
           "firefox",
@@ -4042,6 +4702,10 @@
           "chrome",
           "edge"
         ],
+        "implementedIn": [
+          "chrome",
+          "edge"
+        ],
         "baseline": "Limited",
         "spec": "https://wicg.github.io/controls-list/#solution-outline",
         "priority": "P2"
@@ -4051,6 +4715,11 @@
         "level": "standard",
         "bcdKey": "html.elements.audio.disableremoteplayback",
         "shipsIn": [
+          "chrome",
+          "edge",
+          "safari"
+        ],
+        "implementedIn": [
           "chrome",
           "edge",
           "safari"
@@ -4067,6 +4736,11 @@
           "chrome",
           "edge"
         ],
+        "implementedIn": [
+          "chrome",
+          "edge",
+          "firefox"
+        ],
         "baseline": "Limited",
         "spec": "https://html.spec.whatwg.org/multipage/media.html#attr-media-loading",
         "priority": "P2"
@@ -4076,6 +4750,12 @@
         "level": "baseline",
         "bcdKey": "html.elements.button.command",
         "shipsIn": [
+          "chrome",
+          "edge",
+          "firefox",
+          "safari"
+        ],
+        "implementedIn": [
           "chrome",
           "edge",
           "firefox",
@@ -4095,6 +4775,12 @@
           "firefox",
           "safari"
         ],
+        "implementedIn": [
+          "chrome",
+          "edge",
+          "firefox",
+          "safari"
+        ],
         "baseline": "Newly available",
         "spec": "https://html.spec.whatwg.org/multipage/form-elements.html#attr-button-commandfor",
         "priority": "P1"
@@ -4105,6 +4791,10 @@
         "nonStandard": true,
         "bcdKey": "html.elements.button.interestfor",
         "shipsIn": [
+          "chrome",
+          "edge"
+        ],
+        "implementedIn": [
           "chrome",
           "edge"
         ],
@@ -4120,6 +4810,10 @@
           "chrome",
           "edge"
         ],
+        "implementedIn": [
+          "chrome",
+          "edge"
+        ],
         "baseline": "Limited",
         "priority": "P3"
       },
@@ -4128,6 +4822,12 @@
         "level": "standard",
         "bcdKey": "html.elements.dialog.closedby",
         "shipsIn": [
+          "chrome",
+          "edge",
+          "firefox",
+          "safari"
+        ],
+        "implementedIn": [
           "chrome",
           "edge",
           "firefox",
@@ -4147,6 +4847,12 @@
           "firefox",
           "safari"
         ],
+        "implementedIn": [
+          "chrome",
+          "edge",
+          "firefox",
+          "safari"
+        ],
         "baseline": "Widely available",
         "spec": "https://html.spec.whatwg.org/multipage/forms.html#attr-form-rel",
         "mdn": "https://developer.mozilla.org/docs/Web/HTML/Reference/Attributes/rel",
@@ -4157,6 +4863,10 @@
         "level": "draft",
         "bcdKey": "html.elements.iframe.credentialless",
         "shipsIn": [
+          "chrome",
+          "edge"
+        ],
+        "implementedIn": [
           "chrome",
           "edge"
         ],
@@ -4176,6 +4886,12 @@
           "firefox",
           "safari"
         ],
+        "implementedIn": [
+          "chrome",
+          "edge",
+          "firefox",
+          "safari"
+        ],
         "baseline": "All 4 browsers",
         "priority": "P3"
       },
@@ -4184,6 +4900,12 @@
         "level": "baseline",
         "bcdKey": "html.elements.iframe.loading",
         "shipsIn": [
+          "chrome",
+          "edge",
+          "firefox",
+          "safari"
+        ],
+        "implementedIn": [
           "chrome",
           "edge",
           "firefox",
@@ -4201,6 +4923,10 @@
           "chrome",
           "edge"
         ],
+        "implementedIn": [
+          "chrome",
+          "edge"
+        ],
         "spec": "https://wicg.github.io/trust-token-api/#iframe-private-token",
         "priority": "P2"
       },
@@ -4209,6 +4935,9 @@
         "level": "standard",
         "bcdKey": "html.elements.img.controls",
         "shipsIn": [],
+        "implementedIn": [
+          "safari"
+        ],
         "spec": "https://html.spec.whatwg.org/multipage/embedded-content.html#attr-img-controls",
         "priority": "P3"
       },
@@ -4221,6 +4950,10 @@
         ],
         "previewIn": [
           "firefox"
+        ],
+        "implementedIn": [
+          "firefox",
+          "safari"
         ],
         "baseline": "Limited",
         "spec": "https://html.spec.whatwg.org/multipage/input.html#attr-input-alpha",
@@ -4246,6 +4979,10 @@
         "previewIn": [
           "firefox"
         ],
+        "implementedIn": [
+          "firefox",
+          "safari"
+        ],
         "baseline": "Limited",
         "spec": "https://html.spec.whatwg.org/multipage/input.html#attr-input-colorspace",
         "mdn": "https://developer.mozilla.org/docs/Web/HTML/Reference/Elements/input/color",
@@ -4259,6 +4996,9 @@
         "shipsIn": [
           "safari"
         ],
+        "implementedIn": [
+          "safari"
+        ],
         "baseline": "Limited",
         "mdn": "https://developer.mozilla.org/docs/Web/HTML/Reference/Elements/input/checkbox#switch",
         "priority": "P3"
@@ -4268,6 +5008,12 @@
         "level": "baseline",
         "bcdKey": "html.elements.input.webkitdirectory",
         "shipsIn": [
+          "chrome",
+          "edge",
+          "firefox",
+          "safari"
+        ],
+        "implementedIn": [
           "chrome",
           "edge",
           "firefox",
@@ -4287,6 +5033,12 @@
           "firefox",
           "safari"
         ],
+        "implementedIn": [
+          "chrome",
+          "edge",
+          "firefox",
+          "safari"
+        ],
         "baseline": "Limited",
         "spec": "https://html.spec.whatwg.org/multipage/semantics.html#attr-link-blocking",
         "priority": "P1"
@@ -4301,6 +5053,12 @@
           "firefox",
           "safari"
         ],
+        "implementedIn": [
+          "chrome",
+          "edge",
+          "firefox",
+          "safari"
+        ],
         "baseline": "Widely available",
         "spec": "https://html.spec.whatwg.org/multipage/semantics.html#attr-link-disabled",
         "priority": "P1"
@@ -4310,6 +5068,12 @@
         "level": "baseline",
         "bcdKey": "html.elements.link.fetchpriority",
         "shipsIn": [
+          "chrome",
+          "edge",
+          "firefox",
+          "safari"
+        ],
+        "implementedIn": [
           "chrome",
           "edge",
           "firefox",
@@ -4330,6 +5094,12 @@
           "firefox",
           "safari"
         ],
+        "implementedIn": [
+          "chrome",
+          "edge",
+          "firefox",
+          "safari"
+        ],
         "baseline": "Widely available",
         "spec": "https://html.spec.whatwg.org/multipage/semantics.html#attr-link-imagesizes",
         "priority": "P1"
@@ -4339,6 +5109,12 @@
         "level": "baseline",
         "bcdKey": "html.elements.link.imagesrcset",
         "shipsIn": [
+          "chrome",
+          "edge",
+          "firefox",
+          "safari"
+        ],
+        "implementedIn": [
           "chrome",
           "edge",
           "firefox",
@@ -4358,6 +5134,12 @@
           "firefox",
           "safari"
         ],
+        "implementedIn": [
+          "chrome",
+          "edge",
+          "firefox",
+          "safari"
+        ],
         "baseline": "Limited",
         "spec": "https://html.spec.whatwg.org/multipage/scripting.html#attr-script-blocking",
         "priority": "P1"
@@ -4367,6 +5149,12 @@
         "level": "baseline",
         "bcdKey": "html.elements.script.fetchpriority",
         "shipsIn": [
+          "chrome",
+          "edge",
+          "firefox",
+          "safari"
+        ],
+        "implementedIn": [
           "chrome",
           "edge",
           "firefox",
@@ -4387,6 +5175,12 @@
           "firefox",
           "safari"
         ],
+        "implementedIn": [
+          "chrome",
+          "edge",
+          "firefox",
+          "safari"
+        ],
         "baseline": "Widely available",
         "spec": "https://html.spec.whatwg.org/multipage/embedded-content-other.html#attr-dim-height",
         "priority": "P1"
@@ -4396,6 +5190,12 @@
         "level": "baseline",
         "bcdKey": "html.elements.source.width",
         "shipsIn": [
+          "chrome",
+          "edge",
+          "firefox",
+          "safari"
+        ],
+        "implementedIn": [
           "chrome",
           "edge",
           "firefox",
@@ -4415,6 +5215,12 @@
           "firefox",
           "safari"
         ],
+        "implementedIn": [
+          "chrome",
+          "edge",
+          "firefox",
+          "safari"
+        ],
         "baseline": "Limited",
         "spec": "https://html.spec.whatwg.org/multipage/semantics.html#attr-style-blocking",
         "priority": "P1"
@@ -4424,6 +5230,10 @@
         "level": "standard",
         "bcdKey": "html.elements.template.for",
         "shipsIn": [
+          "chrome",
+          "edge"
+        ],
+        "implementedIn": [
           "chrome",
           "edge"
         ],
@@ -4437,6 +5247,12 @@
         "level": "baseline",
         "bcdKey": "html.elements.template.shadowrootclonable",
         "shipsIn": [
+          "chrome",
+          "edge",
+          "firefox",
+          "safari"
+        ],
+        "implementedIn": [
           "chrome",
           "edge",
           "firefox",
@@ -4457,6 +5273,12 @@
           "firefox",
           "safari"
         ],
+        "implementedIn": [
+          "chrome",
+          "edge",
+          "firefox",
+          "safari"
+        ],
         "baseline": "Newly available",
         "spec": "https://html.spec.whatwg.org/multipage/scripting.html#attr-template-shadowrootcustomelementregistry",
         "mdn": "https://developer.mozilla.org/docs/Web/HTML/Reference/Elements/template#shadowrootcustomelementregistry",
@@ -4467,6 +5289,12 @@
         "level": "baseline",
         "bcdKey": "html.elements.template.shadowrootdelegatesfocus",
         "shipsIn": [
+          "chrome",
+          "edge",
+          "firefox",
+          "safari"
+        ],
+        "implementedIn": [
           "chrome",
           "edge",
           "firefox",
@@ -4487,6 +5315,12 @@
           "firefox",
           "safari"
         ],
+        "implementedIn": [
+          "chrome",
+          "edge",
+          "firefox",
+          "safari"
+        ],
         "baseline": "Widely available",
         "spec": "https://html.spec.whatwg.org/multipage/scripting.html#attr-template-shadowrootmode",
         "mdn": "https://developer.mozilla.org/docs/Web/HTML/Reference/Elements/template#shadowrootmode",
@@ -4501,6 +5335,12 @@
           "chrome",
           "edge"
         ],
+        "implementedIn": [
+          "chrome",
+          "edge",
+          "firefox",
+          "safari"
+        ],
         "baseline": "Limited",
         "mdn": "https://developer.mozilla.org/docs/Web/HTML/Reference/Elements/template#shadowrootreferencetarget",
         "priority": "P3"
@@ -4510,6 +5350,12 @@
         "level": "baseline",
         "bcdKey": "html.elements.template.shadowrootserializable",
         "shipsIn": [
+          "chrome",
+          "edge",
+          "firefox",
+          "safari"
+        ],
+        "implementedIn": [
           "chrome",
           "edge",
           "firefox",
@@ -4527,6 +5373,9 @@
         "shipsIn": [
           "firefox"
         ],
+        "implementedIn": [
+          "firefox"
+        ],
         "spec": "https://html.spec.whatwg.org/multipage/scripting.html#attr-template-shadowrootslotassignment",
         "priority": "P2"
       },
@@ -4535,6 +5384,10 @@
         "level": "draft",
         "bcdKey": "html.elements.video.controlslist",
         "shipsIn": [
+          "chrome",
+          "edge"
+        ],
+        "implementedIn": [
           "chrome",
           "edge"
         ],
@@ -4551,6 +5404,12 @@
           "edge",
           "safari"
         ],
+        "implementedIn": [
+          "chrome",
+          "edge",
+          "firefox",
+          "safari"
+        ],
         "baseline": "Limited",
         "spec": "https://w3c.github.io/picture-in-picture/#dom-htmlvideoelement-disablepictureinpicture",
         "priority": "P2"
@@ -4560,6 +5419,11 @@
         "level": "standard",
         "bcdKey": "html.elements.video.disableremoteplayback",
         "shipsIn": [
+          "chrome",
+          "edge",
+          "safari"
+        ],
+        "implementedIn": [
           "chrome",
           "edge",
           "safari"
@@ -4576,6 +5440,11 @@
           "chrome",
           "edge"
         ],
+        "implementedIn": [
+          "chrome",
+          "edge",
+          "firefox"
+        ],
         "baseline": "Limited",
         "spec": "https://html.spec.whatwg.org/multipage/media.html#attr-media-loading",
         "priority": "P2"
@@ -4585,6 +5454,11 @@
         "level": "standard",
         "bcdKey": "html.elements.video.playsinline",
         "shipsIn": [
+          "chrome",
+          "edge",
+          "safari"
+        ],
+        "implementedIn": [
           "chrome",
           "edge",
           "safari"
@@ -4601,6 +5475,9 @@
         "nonStandard": true,
         "bcdKey": "html.global_attributes.anchor",
         "shipsIn": [],
+        "implementedIn": [
+          "chrome"
+        ],
         "mdn": "https://developer.mozilla.org/docs/Web/HTML/Reference/Global_attributes/anchor",
         "priority": "P3"
       },
@@ -4609,6 +5486,11 @@
         "level": "draft",
         "bcdKey": "html.global_attributes.containertiming",
         "shipsIn": [],
+        "implementedIn": [
+          "chrome",
+          "edge",
+          "firefox"
+        ],
         "baseline": "Limited",
         "spec": "https://w3c.github.io/container-timing/#dom-htmlelement-containertiming",
         "mdn": "https://developer.mozilla.org/docs/Web/HTML/Reference/Global_attributes/containertiming",
@@ -4619,6 +5501,11 @@
         "level": "draft",
         "bcdKey": "html.global_attributes.containertimingignore",
         "shipsIn": [],
+        "implementedIn": [
+          "chrome",
+          "edge",
+          "firefox"
+        ],
         "baseline": "Limited",
         "spec": "https://w3c.github.io/container-timing/#dom-htmlelement-containertimingignore",
         "mdn": "https://developer.mozilla.org/docs/Web/HTML/Reference/Global_attributes/containertimingignore",
@@ -4633,6 +5520,10 @@
           "chrome",
           "edge"
         ],
+        "implementedIn": [
+          "chrome",
+          "edge"
+        ],
         "baseline": "Limited",
         "priority": "P3"
       },
@@ -4641,6 +5532,10 @@
         "level": "draft",
         "bcdKey": "html.global_attributes.elementtiming",
         "shipsIn": [
+          "chrome",
+          "edge"
+        ],
+        "implementedIn": [
           "chrome",
           "edge"
         ],
@@ -4656,6 +5551,10 @@
           "chrome",
           "edge"
         ],
+        "implementedIn": [
+          "chrome",
+          "edge"
+        ],
         "baseline": "Limited",
         "priority": "P3"
       },
@@ -4668,6 +5567,10 @@
           "chrome",
           "edge"
         ],
+        "implementedIn": [
+          "chrome",
+          "edge"
+        ],
         "baseline": "Limited",
         "priority": "P3"
       },
@@ -4676,6 +5579,12 @@
         "level": "standard",
         "bcdKey": "html.global_attributes.headingoffset",
         "shipsIn": [
+          "firefox",
+          "safari"
+        ],
+        "implementedIn": [
+          "chrome",
+          "edge",
           "firefox",
           "safari"
         ],
@@ -4692,6 +5601,12 @@
           "firefox",
           "safari"
         ],
+        "implementedIn": [
+          "chrome",
+          "edge",
+          "firefox",
+          "safari"
+        ],
         "baseline": "Limited",
         "spec": "https://html.spec.whatwg.org/multipage/sections.html#heading-levels-&-offsets",
         "mdn": "https://developer.mozilla.org/docs/Web/HTML/Reference/Global_attributes/headingreset",
@@ -4702,6 +5617,11 @@
         "level": "standard",
         "bcdKey": "html.global_attributes.writingsuggestions",
         "shipsIn": [
+          "chrome",
+          "edge",
+          "safari"
+        ],
+        "implementedIn": [
           "chrome",
           "edge",
           "safari"
