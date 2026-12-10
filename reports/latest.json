@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-12-09T06:42:09.169Z",
+  "generatedAt": "2026-12-10T06:42:48.112Z",
   "sources": {
     "mdn-data": "2.38.1",
     "@mdn/browser-compat-data": "8.1.12",
-    "@webref/css": "8.8.2",
+    "@webref/css": "8.8.3",
     "@webref/elements": "2.9.2",
     "web-features": "3.49.0"
   },
   "vscode": {
-    "version": "1.149.1",
+    "version": "1.150.0",
     "vscode-css-languageservice": "7.0.0-next.4",
     "vscode-html-languageservice": "6.0.0-next.3"
   },
@@ -22,23 +22,23 @@
   },
   "summary": {
     "cssProperties": {
-      "total": 281,
+      "total": 282,
       "P1": 1,
       "P2": 60,
-      "P3": 220,
+      "P3": 221,
       "baseline": 1,
       "standard": 19,
-      "draft": 206,
+      "draft": 207,
       "proprietary": 55
     },
     "atRules": {
-      "total": 37,
+      "total": 36,
       "P1": 0,
       "P2": 1,
-      "P3": 36,
+      "P3": 35,
       "baseline": 0,
       "standard": 0,
-      "draft": 37,
+      "draft": 36,
       "proprietary": 0
     },
     "selectors": {
@@ -1124,6 +1124,14 @@
         "level": "standard",
         "shipsIn": [],
         "spec": "https://drafts.csswg.org/css-speech-1/#propdef-cue-before",
+        "inSpec": true,
+        "priority": "P3"
+      },
+      {
+        "name": "display-visibility",
+        "level": "draft",
+        "shipsIn": [],
+        "spec": "https://drafts.csswg.org/css-display-4/#propdef-display-visibility",
         "inSpec": true,
         "priority": "P3"
       },
@@ -3437,13 +3445,6 @@
         "spec": "https://drafts.csswg.org/css-mixins-1/#at-ruledef-function",
         "mdn": "https://developer.mozilla.org/docs/Web/CSS/Reference/At-rules/@function",
         "priority": "P2"
-      },
-      {
-        "name": "@historical-forms",
-        "level": "draft",
-        "shipsIn": [],
-        "spec": "https://drafts.csswg.org/css-fonts-4/#at-ruledef-font-feature-values-historical-forms",
-        "priority": "P3"
       },
       {
         "name": "@left-bottom",
