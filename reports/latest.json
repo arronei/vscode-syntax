@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-10T06:42:48.112Z",
+  "generatedAt": "2026-12-11T06:42:31.479Z",
   "sources": {
     "mdn-data": "2.38.1",
-    "@mdn/browser-compat-data": "8.1.12",
+    "@mdn/browser-compat-data": "8.1.13",
     "@webref/css": "8.8.3",
     "@webref/elements": "2.9.2",
-    "web-features": "3.49.0"
+    "web-features": "3.50.0"
   },
   "vscode": {
     "version": "1.150.0",
@@ -66,8 +66,8 @@
       "P1": 22,
       "P2": 15,
       "P3": 10,
-      "baseline": 18,
-      "standard": 15,
+      "baseline": 21,
+      "standard": 12,
       "draft": 6,
       "proprietary": 8
     },
@@ -144,20 +144,16 @@
       {
         "name": "background-repeat-x",
         "level": "draft",
-        "bcdKey": "css.properties.background-repeat-x",
         "shipsIn": [],
         "spec": "https://drafts.csswg.org/css-backgrounds-4/#propdef-background-repeat-x",
-        "mdn": "https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/background-repeat-x",
         "inSpec": true,
         "priority": "P3"
       },
       {
         "name": "background-repeat-y",
         "level": "draft",
-        "bcdKey": "css.properties.background-repeat-y",
         "shipsIn": [],
         "spec": "https://drafts.csswg.org/css-backgrounds-4/#propdef-background-repeat-y",
-        "mdn": "https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/background-repeat-y",
         "inSpec": true,
         "priority": "P3"
       },
@@ -4589,6 +4585,7 @@
           "chrome",
           "edge"
         ],
+        "baseline": "Limited",
         "spec": "https://w3c.github.io/mediacapture-extensions/#the-usermedia-html-element",
         "priority": "P2"
       },
@@ -5026,7 +5023,7 @@
       },
       {
         "name": "<link blocking>",
-        "level": "standard",
+        "level": "baseline",
         "bcdKey": "html.elements.link.blocking",
         "shipsIn": [
           "chrome",
@@ -5040,7 +5037,7 @@
           "firefox",
           "safari"
         ],
-        "baseline": "Limited",
+        "baseline": "Newly available",
         "spec": "https://html.spec.whatwg.org/multipage/semantics.html#attr-link-blocking",
         "priority": "P1"
       },
@@ -5127,7 +5124,7 @@
       },
       {
         "name": "<script blocking>",
-        "level": "standard",
+        "level": "baseline",
         "bcdKey": "html.elements.script.blocking",
         "shipsIn": [
           "chrome",
@@ -5141,7 +5138,7 @@
           "firefox",
           "safari"
         ],
-        "baseline": "Limited",
+        "baseline": "Newly available",
         "spec": "https://html.spec.whatwg.org/multipage/scripting.html#attr-script-blocking",
         "priority": "P1"
       },
@@ -5208,7 +5205,7 @@
       },
       {
         "name": "<style blocking>",
-        "level": "standard",
+        "level": "baseline",
         "bcdKey": "html.elements.style.blocking",
         "shipsIn": [
           "chrome",
@@ -5222,7 +5219,7 @@
           "firefox",
           "safari"
         ],
-        "baseline": "Limited",
+        "baseline": "Newly available",
         "spec": "https://html.spec.whatwg.org/multipage/semantics.html#attr-style-blocking",
         "priority": "P1"
       },

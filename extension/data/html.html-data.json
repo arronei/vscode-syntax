@@ -345,7 +345,7 @@
         },
         {
           "name": "blocking",
-          "level": "standard",
+          "level": "baseline",
           "valueSet": "blocking",
           "description": {
             "kind": "markdown",
@@ -362,7 +362,8 @@
             "O91"
           ],
           "status": {
-            "baseline": false
+            "baseline": "low",
+            "baseline_low_date": "2026-12-08"
           },
           "references": [
             {
@@ -411,7 +412,7 @@
         },
         {
           "name": "blocking",
-          "level": "standard",
+          "level": "baseline",
           "valueSet": "blocking",
           "description": {
             "kind": "markdown",
@@ -428,7 +429,8 @@
             "O91"
           ],
           "status": {
-            "baseline": false
+            "baseline": "low",
+            "baseline_low_date": "2026-12-08"
           },
           "references": [
             {
@@ -972,7 +974,7 @@
       "attributes": [
         {
           "name": "blocking",
-          "level": "standard",
+          "level": "baseline",
           "valueSet": "blocking",
           "description": {
             "kind": "markdown",
@@ -989,7 +991,8 @@
             "O91"
           ],
           "status": {
-            "baseline": false
+            "baseline": "low",
+            "baseline_low_date": "2026-12-08"
           },
           "references": [
             {
@@ -1161,6 +1164,9 @@
         "CA151",
         "O135"
       ],
+      "status": {
+        "baseline": false
+      },
       "references": [
         {
           "name": "Specification",
