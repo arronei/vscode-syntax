@@ -38,6 +38,8 @@ jobs:
           node-version: 22
       - name: Rebuild the gap report and the extension on the latest data
         if: github.event_name != 'push'
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
         run: |
           node tools/cli.mjs update
           git show HEAD:reports/latest.json > "$RUNNER_TEMP/prev.json"

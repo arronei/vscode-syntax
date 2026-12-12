@@ -11,13 +11,17 @@
 import crypto from 'crypto';
 import zlib from 'zlib';
 
-// Three tries, so one dropped connection doesn't fail the daily run. A 404 is an answer, not a hiccup: no retry.
+// Five tries, so a dropped connection or a rate limit doesn't fail the daily run: raw.githubusercontent.com answered
+// the shared runner IP with HTTP 429 on 2026-12-12. A 404 is an answer, not a hiccup: no retry. A token, when the
+// workflow passes one, lifts raw.githubusercontent.com's limit.
 const get = async (url) => {
+  const headers = process.env.GITHUB_TOKEN && url.startsWith('https://raw.githubusercontent.com/') ? { Authorization: `Bearer ${process.env.GITHUB_TOKEN}` } : {};
   for (let i = 1; ; i++) {
-    const res = await fetch(url).catch((e) => (i < 3 ? undefined : Promise.reject(e)));
+    const res = await fetch(url, { headers }).catch((e) => (i < 5 ? undefined : Promise.reject(e)));
     if (res?.ok) return Buffer.from(await res.arrayBuffer());
-    if (res && (res.status === 404 || i === 3)) throw Object.assign(new Error(`${url}: HTTP ${res.status}`), { status: res.status });
-    await new Promise((r) => setTimeout(r, 2000 * i));
+    if (res && (res.status === 404 || i === 5)) throw Object.assign(new Error(`${url}: HTTP ${res.status}`), { status: res.status });
+    const wait = Math.min(Number(res?.headers.get('retry-after')) || 0, 60) * 1000;
+    await new Promise((r) => setTimeout(r, wait || 5000 * i));
   }
 };
 const releases = JSON.parse(await get('https://update.code.visualstudio.com/api/releases/stable')); // newest first
