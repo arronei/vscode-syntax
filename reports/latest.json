@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-12-15T06:42:45.631Z",
+  "generatedAt": "2026-12-16T06:31:53.045Z",
   "sources": {
-    "mdn-data": "2.38.1",
+    "mdn-data": "2.39.0",
     "@mdn/browser-compat-data": "8.1.13",
     "@webref/css": "8.8.3",
     "@webref/elements": "2.9.2",
     "web-features": "3.50.0"
   },
   "vscode": {
-    "version": "1.150.0",
+    "version": "1.151.0",
     "vscode-css-languageservice": "7.0.0-next.4",
     "vscode-html-languageservice": "6.0.0-next.3"
   },
