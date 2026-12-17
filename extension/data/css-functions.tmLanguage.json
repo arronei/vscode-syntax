@@ -3,7 +3,7 @@
   "injectionSelector": "L:meta.property-value.css -comment -string",
   "patterns": [
     {
-      "begin": "(?i)(?<![\\w-])(alpha|anchor|anchor-size|calc-interpolate|calc-mix|calc-size|change|click|color-interpolate|color-layers|content|contrast-color|control-value|cross-origin|cycle|dblclick|device-cmyk|dynamic-range-limit-mix|env|fade|filter|first-valid|focusin|focusout|hdr-color|ictcp|ident|image|inherit|input|integrity|interpolate|jzazbz|jzczhz|keypress|leader|light-dark|linear|media|mod|paint|palette-mix|param|path|pointer|pointerdown|pointerenter|pointerleave|pointerup|progress|random|random-item|ray|referrer-policy|rem|round|running|scroll|shape|sibling-count|sibling-index|snap-block|snap-inline|src|string|stripes|superellipse|supports|target-counter|target-counters|target-text|transform-interpolate|transform-mix|type|url-pattern|view|wcag2|xywh)(\\()",
+      "begin": "(?i)(?<![\\w-])(alpha|anchor|anchor-size|calc-interpolate|calc-mix|calc-size|change|click|color-interpolate|color-layers|content|contrast-color|control-value|cross-origin|cycle|dblclick|device-cmyk|dynamic-range-limit-mix|env|fade|filter|first-valid|focusin|focusout|freeform-gradient|hdr-color|ictcp|ident|image|inherit|input|integrity|interpolate|jzazbz|jzczhz|keypress|leader|light-dark|linear|media|mesh-gradient|mod|paint|palette-mix|param|path|pointer|pointerdown|pointerenter|pointerleave|pointerup|progress|random|random-item|ray|referrer-policy|rem|round|running|scroll|shape|sibling-count|sibling-index|snap-block|snap-inline|src|string|stripes|superellipse|supports|target-counter|target-counters|target-text|transform-interpolate|transform-mix|type|url-pattern|view|wcag2|xywh)(\\()",
       "beginCaptures": {
         "1": {
           "name": "support.function.misc.css"

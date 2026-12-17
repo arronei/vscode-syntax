@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-16T06:31:53.045Z",
+  "generatedAt": "2026-12-17T06:32:30.434Z",
   "sources": {
     "mdn-data": "2.39.0",
     "@mdn/browser-compat-data": "8.1.13",
-    "@webref/css": "8.8.3",
+    "@webref/css": "8.8.4",
     "@webref/elements": "2.9.2",
     "web-features": "3.50.0"
   },
@@ -22,13 +22,13 @@
   },
   "summary": {
     "cssProperties": {
-      "total": 282,
+      "total": 281,
       "P1": 1,
       "P2": 60,
-      "P3": 221,
+      "P3": 220,
       "baseline": 1,
       "standard": 19,
-      "draft": 207,
+      "draft": 206,
       "proprietary": 55
     },
     "atRules": {
@@ -154,14 +154,6 @@
         "level": "draft",
         "shipsIn": [],
         "spec": "https://drafts.csswg.org/css-backgrounds-4/#propdef-background-repeat-y",
-        "inSpec": true,
-        "priority": "P3"
-      },
-      {
-        "name": "background-tbd",
-        "level": "draft",
-        "shipsIn": [],
-        "spec": "https://drafts.csswg.org/css-backgrounds-4/#propdef-background-tbd",
         "inSpec": true,
         "priority": "P3"
       },
