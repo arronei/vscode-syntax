@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-17T06:32:30.434Z",
+  "generatedAt": "2026-12-18T06:32:03.664Z",
   "sources": {
     "mdn-data": "2.39.0",
-    "@mdn/browser-compat-data": "8.1.13",
+    "@mdn/browser-compat-data": "8.1.14",
     "@webref/css": "8.8.4",
     "@webref/elements": "2.9.2",
-    "web-features": "3.50.0"
+    "web-features": "3.51.0"
   },
   "vscode": {
     "version": "1.151.0",
@@ -62,13 +62,13 @@
       "proprietary": 0
     },
     "htmlAttributes": {
-      "total": 47,
+      "total": 48,
       "P1": 22,
       "P2": 15,
-      "P3": 10,
-      "baseline": 21,
-      "standard": 12,
-      "draft": 6,
+      "P3": 11,
+      "baseline": 22,
+      "standard": 11,
+      "draft": 7,
       "proprietary": 8
     },
     "globalAttributes": {
@@ -616,6 +616,7 @@
         ],
         "baseline": "Limited",
         "spec": "https://drafts.csswg.org/css-gaps-1/#propdef-column-rule-inset",
+        "mdn": "https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/column-rule-inset",
         "inSpec": true,
         "priority": "P2"
       },
@@ -1789,6 +1790,7 @@
         ],
         "baseline": "Limited",
         "spec": "https://drafts.csswg.org/css-gaps-1/#propdef-row-rule-inset",
+        "mdn": "https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/row-rule-inset",
         "inSpec": true,
         "priority": "P2"
       },
@@ -4310,6 +4312,7 @@
         ],
         "baseline": "Limited",
         "spec": "https://wicg.github.io/install-element/#dfn-install",
+        "mdn": "https://developer.mozilla.org/docs/Web/HTML/Reference/Elements/install",
         "priority": "P2"
       },
       {
@@ -4809,7 +4812,7 @@
       },
       {
         "name": "<dialog closedby>",
-        "level": "standard",
+        "level": "baseline",
         "bcdKey": "html.elements.dialog.closedby",
         "shipsIn": [
           "chrome",
@@ -4823,7 +4826,7 @@
           "firefox",
           "safari"
         ],
-        "baseline": "Limited",
+        "baseline": "Newly available",
         "spec": "https://html.spec.whatwg.org/multipage/interactive-elements.html#attr-dialog-closedby",
         "priority": "P1"
       },
@@ -4847,6 +4850,18 @@
         "spec": "https://html.spec.whatwg.org/multipage/forms.html#attr-form-rel",
         "mdn": "https://developer.mozilla.org/docs/Web/HTML/Reference/Attributes/rel",
         "priority": "P1"
+      },
+      {
+        "name": "<iframe connectionAllowlist>",
+        "level": "draft",
+        "bcdKey": "html.elements.iframe.connectionAllowlist",
+        "shipsIn": [],
+        "implementedIn": [
+          "chrome",
+          "edge"
+        ],
+        "spec": "https://w3c.github.io/connection-allowlists/#element-attrdef-iframe-connectionallowlist",
+        "priority": "P3"
       },
       {
         "name": "<iframe credentialless>",

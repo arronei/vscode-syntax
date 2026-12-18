@@ -941,7 +941,7 @@
       "attributes": [
         {
           "name": "closedby",
-          "level": "standard",
+          "level": "baseline",
           "valueSet": "closedby",
           "description": {
             "kind": "markdown",
@@ -958,7 +958,8 @@
             "O119"
           ],
           "status": {
-            "baseline": false
+            "baseline": "low",
+            "baseline_low_date": "2026-12-14"
           },
           "references": [
             {
@@ -1429,6 +1430,10 @@
         "baseline": false
       },
       "references": [
+        {
+          "name": "MDN Reference",
+          "url": "https://developer.mozilla.org/docs/Web/HTML/Reference/Elements/install"
+        },
         {
           "name": "Specification",
           "url": "https://wicg.github.io/install-element/#dfn-install"

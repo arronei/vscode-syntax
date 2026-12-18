@@ -462,6 +462,10 @@
       },
       "references": [
         {
+          "name": "MDN Reference",
+          "url": "https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/column-rule-inset"
+        },
+        {
           "name": "Specification",
           "url": "https://drafts.csswg.org/css-gaps-1/#propdef-column-rule-inset"
         }
@@ -3037,6 +3041,10 @@
       },
       "references": [
         {
+          "name": "MDN Reference",
+          "url": "https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/row-rule-inset"
+        },
+        {
           "name": "Specification",
           "url": "https://drafts.csswg.org/css-gaps-1/#propdef-row-rule-inset"
         }
@@ -4307,7 +4315,8 @@
         {
           "name": "none",
           "browsers": [
-            "S27.3"
+            "S27.3",
+            "SM27.3"
           ],
           "baseline": {
             "status": "false"
@@ -4316,7 +4325,8 @@
         {
           "name": "discard-before",
           "browsers": [
-            "S27.3"
+            "S27.3",
+            "SM27.3"
           ],
           "baseline": {
             "status": "false"
@@ -4325,7 +4335,8 @@
         {
           "name": "discard-after",
           "browsers": [
-            "S27.3"
+            "S27.3",
+            "SM27.3"
           ],
           "baseline": {
             "status": "false"
@@ -4334,7 +4345,8 @@
         {
           "name": "discard-inner",
           "browsers": [
-            "S27.3"
+            "S27.3",
+            "SM27.3"
           ],
           "baseline": {
             "status": "false"
@@ -4346,7 +4358,8 @@
       ],
       "status": "experimental",
       "browsers": [
-        "S27.3"
+        "S27.3",
+        "SM27.3"
       ],
       "baseline": {
         "status": "false"
@@ -4370,7 +4383,8 @@
         {
           "name": "auto",
           "browsers": [
-            "S27.3"
+            "S27.3",
+            "SM27.3"
           ],
           "baseline": {
             "status": "false"
@@ -4379,7 +4393,8 @@
         {
           "name": "avoid",
           "browsers": [
-            "S27.3"
+            "S27.3",
+            "SM27.3"
           ],
           "baseline": {
             "status": "false"
@@ -4391,7 +4406,8 @@
       ],
       "status": "experimental",
       "browsers": [
-        "S27.3"
+        "S27.3",
+        "SM27.3"
       ],
       "baseline": {
         "status": "false"
@@ -4695,7 +4711,8 @@
       },
       "status": "experimental",
       "browsers": [
-        "S27.2"
+        "S27.2",
+        "SM27.2"
       ],
       "baseline": {
         "status": "false"
