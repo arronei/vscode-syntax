@@ -6,7 +6,8 @@
 # extension in real VS Code stable (npm run check-vscode) before committing or releasing anything.
 # Any run whose extension version has no GitHub Release yet publishes the .vsix to the VS Code Marketplace,
 # then creates the release (tag vX.Y.Z) with the .vsix attached.
-# One-time setup: Settings → Pages → Source: GitHub Actions, and a VSCE_PAT repo secret (Marketplace → Manage).
+# One-time setup: Settings → Pages → Source: GitHub Actions, and a Trusted Publishing policy for this repository
+# and pages.yml on the Marketplace's publisher page (docs/site.md). There is no token to store or renew.
 name: Pages
 
 on:
@@ -20,7 +21,7 @@ on:
 permissions:
   contents: write
   pages: write
-  id-token: write
+  id-token: write # the Pages deployment, and Marketplace Trusted Publishing
 
 concurrency:
   group: pages
@@ -74,15 +75,13 @@ jobs:
       - name: Release the extension if its version is new
         env:
           GH_TOKEN: ${{ github.token }}
-          VSCE_PAT: ${{ secrets.VSCE_PAT }}
         run: |
           v=v$(node -p "require('./extension/package.json').version")
           gh release view "$v" >/dev/null 2>&1 && exit 0
           # Marketplace first: if it fails, no release is made and the next run retries
-          if [ -n "$VSCE_PAT" ]; then
-            npx -y @vscode/vsce@4 publish --packagePath _site/web-spec-additions.vsix --skip-duplicate
-          else
-            echo "::warning::VSCE_PAT secret not set, so $v wasn't published to the Marketplace"
+          if ! npx -y @vscode/vsce@4 publish --oidc --packagePath _site/web-spec-additions.vsix --skip-duplicate; then
+            echo "::error::$v wasn't published. If the Marketplace refused the sign-in, check the Trusted Publishing policy (docs/site.md), then use Run workflow to try again."
+            exit 1
           fi
           cat extension/CONTENTS.md - > notes.md <<'EOF'
 

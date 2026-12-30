@@ -26,6 +26,16 @@ npx -y serve _site
 
 One-time setup: **Settings → Pages → Source: GitHub Actions**. Pages on a private repo needs a paid GitHub plan, and the published site is public.
 
+The same workflow publishes new extension versions to the Marketplace. It signs in with [Trusted Publishing](https://code.visualstudio.com/api/working-with-extensions/publishing-extension), so there is no token to store or renew. On the [publisher page](https://marketplace.visualstudio.com/manage/publishers/arronei), open **Trusted Publishing**, expand **Create** and enter:
+
+| Field | Value |
+|---|---|
+| Policy name | `vscode-syntax` |
+| Repository owner | `arronei` |
+| Repository name | `vscode-syntax` |
+| Workflow filename | `pages.yml` |
+| Environment | leave empty |
+
 ## Status badges
 
 The README's Status table. `build-site` draws one SVG per badge to `_site/badges/`, in shields.io's flat style, and the README shows the published copies. They don't come from shields.io: GitHub shows README images through its image proxy, which on 2026-12-07 timed out on every shields.io badge on GitHub, but reaches Pages.
